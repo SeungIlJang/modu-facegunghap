@@ -1,6 +1,6 @@
 # 데이터 형태와 교체 지점
 
-화면은 `src/services/compatibility.js`의 함수만 호출한다.
+화면은 사진·궁합·광고 풀이에 `src/services/compatibility.js`의 함수만 호출한다. 공유는 `src/services/share.js`(보내기)와 `shareCode.js`(받은 링크 읽기)를 호출한다.
 
 | 함수 | 상태 | 하는 일 |
 |---|---|---|
@@ -9,8 +9,8 @@
 | `findFaces(file)` | 실제, 새로 추가 | 같이 찍은 사진. `{ image, aspect, faces: [{ index, box, issue, message, photo }] }`. 얼굴은 최대 4개까지 찾고 왼쪽부터 정렬. 쓸 수 없는 얼굴은 `photo`가 `null` |
 | `measureFace(photo)` | 실제 | 사진 객체 → 한 사람 |
 | `getCompatibility(a, b, category)` | 실제 | 궁합 결과. 같은 얼굴이면 `same-photo` 오류 |
-
-광고 뒤 풀이 열기는 `src/services/rewardGate.js`(인성측정과 같은 `hasAds`·`prepare`·`unlock`), 공유는 `src/services/share.js`와 `shareCode.js`가 맡는다.
+| `unlockReadings()` | 실제 | 광고 뒤 풀이 열기. 열어도 되면 `true`. 인성측정의 `rewardGate` 방식: 스토어 앱에 광고 단위와 광고 플러그인이 있으면 보상형 광고가 먼저 나오고, 광고를 못 불러오면 바로 `true`, 끝까지 보지 않고 닫으면 `false`. 웹과 광고 없는 앱은 바로 `true` |
+| `readingsHaveAd()` | 실제, 새로 추가 | 버튼에 "광고 보고"를 붙일지. 광고를 미리 불러 둔다 |
 
 사진 객체는 `{ id, aspect, landmarks, captureMetrics, portrait }`이다. 사진 원본은 두지 않고, 얼굴 둘레를 256px로 자른 `portrait`(data URL)만 화면의 동그라미에 쓴다. 사진 객체와 사람 결과는 `session`(메모리)에만 있고, 처음 화면으로 가거나 다시 하기, 앱 종료 때 사라진다.
 
@@ -42,7 +42,7 @@
 
 같은 사진이거나 측정값이 모두 같으면 `getCompatibility`가 `same-photo` 오류를 낸다.
 
-`src/mock/scenarios.json`에는 높은·중간·낮은 점수, 네 분야, 같은 사진, 긴 별명, 긴 풀이 경우가 있다. `scripts/build-mock.py`가 참조 프로젝트의 **원문 구절만** 가져와 fixture를 생성한다. 다른 풀이 문장은 생성하지 않고 모두 명시적인 임시 문구다. 실제 계산기 연결 뒤 이 스크립트는 화면 확인용 fixture 제작에만 쓴다.
+`src/mock/scenarios.json`에는 높은·중간·낮은 점수, 네 분야, 같은 사진, 긴 별명, 긴 풀이 경우가 있다. `scripts/build-mock.py`가 참조 프로젝트의 **원문 구절만** 가져와 fixture를 생성한다. 다른 풀이 문장은 생성하지 않고 모두 명시적인 임시 문구다. 이 fixture는 개발 서버의 미리보기에만 쓰이고, 배포 빌드에서는 `loadFixtures`가 `preview-disabled` 오류를 내어 열리지 않는다.
 
 ## 공유 링크
 

@@ -2,33 +2,24 @@
 import { computed, onMounted, ref, watchEffect } from 'vue'
 import { useRouter } from 'vue-router'
 import { session } from '../stores/session.js'
-import { rewardGate } from '../services/rewardGate.js'
+import { readingsHaveAd, unlockReadings } from '../services/compatibility.js'
 import QuoteBlock from '../components/QuoteBlock.vue'
 const router = useRouter()
 watchEffect(() => { if (!session.result) router.replace('/prepare') })
 const result = computed(() => session.result)
-// The rewarded ad, the way ai-human-scanner does it: in the store app with an ad unit, a short ad comes first.
-// If no ad can be loaded the readings simply open; closed early, they stay shut. Once open, they stay open for this
-// pair without another ad. The website and an app without the ad plugin open them at once.
-const busy = ref(false), hasAds = ref(false), adReady = ref(false), notice = ref('')
+// The longer readings open behind the rewarded ad (unlockReadings). Once open, they stay open for this pair.
+const busy = ref(false), hasAds = ref(false), notice = ref('')
 onMounted(async () => {
   if (session.unlocked || !result.value?.locked.length) return
-  hasAds.value = await rewardGate.hasAds()
-  adReady.value = await rewardGate.prepare()
+  hasAds.value = await readingsHaveAd()
 })
 async function unlock() {
   if (busy.value) return
   busy.value = true
   notice.value = ''
   try {
-    // The first load may have failed or still be running; try once more before opening without an ad.
-    if (hasAds.value && !adReady.value) adReady.value = await rewardGate.prepare()
-    session.unlocked = await rewardGate.unlock(adReady.value)
-    if (!session.unlocked) {
-      notice.value = '광고를 끝까지 보면 풀이가 열려요.'
-      // A shown ad is used up. Load another for the next try.
-      adReady.value = await rewardGate.prepare()
-    }
+    session.unlocked = await unlockReadings()
+    if (!session.unlocked) notice.value = '광고를 끝까지 보면 풀이가 열려요.'
   } finally { busy.value = false }
 }
 </script>

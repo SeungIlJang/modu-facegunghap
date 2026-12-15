@@ -1,3 +1,4 @@
+import { rewardGate } from './rewardGate.js'
 // Fixture preview links (#/result?demo=high) and the mock-case picker are developer tools.
 // They run in `npm run dev`; set VITE_ENABLE_MOCK_PREVIEW=true to keep them in a build for review.
 export const previewEnabled = import.meta.env.DEV || import.meta.env.VITE_ENABLE_MOCK_PREVIEW === 'true'
@@ -75,6 +76,27 @@ export async function findFaces(file) {
     return { index, box: faceBox(points), issue, message: issue ? photoMessages[issue] : '', photo: issue ? null : photoFromFace(canvas, result, index, `${fileId}#${index}`) }
   }).sort((a, b) => a.box.left - b.box.left)
   return { image: canvas.toDataURL('image/jpeg', .85), aspect: canvas.width / canvas.height, faces }
+}
+
+// Opening the longer readings behind the rewarded ad, the way ai-human-scanner's rewardGate does it: in the store
+// app with an ad unit, a short ad comes first; if no ad can be loaded the readings simply open; closed early, they
+// stay shut. The website and an app without the ad plugin open them at once.
+let adReady = false
+// Whether the button should say an ad comes first. Loads the ad ahead of time so the button responds at once.
+export async function readingsHaveAd() {
+  const hasAds = await rewardGate.hasAds()
+  if (hasAds && !adReady) adReady = await rewardGate.prepare()
+  return hasAds
+}
+// → true when the readings may open (the contract in docs/DATA_SHAPE.md).
+export async function unlockReadings() {
+  // The first load may have failed or still be running; try once more before opening without an ad.
+  if (!adReady && await rewardGate.hasAds()) adReady = await rewardGate.prepare()
+  const opened = await rewardGate.unlock(adReady)
+  // A shown ad is used up. After an ad closed early, load another for the next try.
+  adReady = false
+  if (!opened) adReady = await rewardGate.prepare()
+  return opened
 }
 
 export const scenarioNames = ['high', 'middle', 'low', 'long', 'duplicate']
