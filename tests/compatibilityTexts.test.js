@@ -122,3 +122,11 @@ test('no placeholder text left in screens, components or the rule data', () => {
   for (const text of allTexts()) assert.doesNotMatch(text.text, placeholder, text.where)
   for (const rule of rules.rules) for (const gist of Object.values(rule.gist)) assert.doesNotMatch(gist, placeholder, rule.id)
 })
+
+// The feature readings come from ai-human-scanner. This app shows them next to a compatibility result, so its copy
+// leaves out that app's "거짓말 횟수" score talk (the owner's choice); the classical passages stay as they are.
+test('the feature readings shown on the detail screen do not talk about lying', () => {
+  const shown = faceData.rules.flatMap(rule => ['high', 'mid', 'low'].map(band => rule[band]?.reading).filter(Boolean))
+  assert.ok(shown.length > 30)
+  for (const reading of shown) assert.doesNotMatch(reading, /거짓말/, reading)
+})

@@ -5,7 +5,7 @@
 | Noto Sans KR | https://github.com/google/fonts/tree/main/ofl/notosanskr | SIL OFL 1.1 | 내장 본문 글꼴. 원문은 `licenses/Noto-Sans-KR-OFL.txt`와 `public/licenses/`에 포함 |
 | Noto Serif KR | https://github.com/google/fonts/tree/main/ofl/notoserifkr | SIL OFL 1.1 | 내장 제목·원문 글꼴. 원문은 `licenses/Noto-Serif-KR-OFL.txt`와 `public/licenses/`에 포함 |
 | 《신상전편》 원문 구절 | 모두의 인성측정 `src/data/physiognomy-rules.json`을 `src/data/`에 복사. 원문은 위키문헌 《고금도서집성》 예술전 상술부 수록본 | 저작권 만료 고전 원문 | 부위별 원문 자리만 사용. 다른 원문은 쓰지 않음 |
-| 부위별 풀이·점수 환산 규칙 | 모두의 인성측정(같은 운영자)의 `physiognomy-rules.json`, `score-config.json`, `physiognomy-sources.json` | 같은 운영자의 자체 자료 | 한 사람의 측정 결과 |
+| 부위별 풀이·점수 환산 규칙 | 모두의 인성측정(같은 운영자)의 `physiognomy-rules.json`, `score-config.json`, `physiognomy-sources.json` | 같은 운영자의 자체 자료 | 한 사람의 측정 결과. 이 앱의 복사본에서는 입술 두께 풀이 두 문장의 "거짓말" 표현만 바꿈(원문 구절은 그대로) |
 | 얼굴 측정·촬영 코드 | 모두의 인성측정(같은 운영자) `faceDetector`, `faceMeasurements`, `faceShapeScore`, `physiognomyScore`, `cameraService`, `autoCapture`, `captureQuality`, `faceProjection`, `platform`, `sw.js` | 같은 운영자의 자체 코드 | 각 파일 머리에 출처와 바꾼 점을 적음 |
 | @mediapipe/tasks-vision 1.2.3 | https://github.com/google-ai-edge/mediapipe | Apache-2.0. 원문은 `licenses/MEDIAPIPE-APACHE-LICENSE.txt`, `public/licenses/` | 얼굴 특징점 검출. `public/wasm/`은 같은 버전 패키지의 WASM 사본 |
 | Face Landmarker 모델 `face_landmarker.task` | https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task (SHA-256 `64184e22…0bc9ff`, 인성측정과 같은 파일) | 모델 카드에 Apache-2.0 표기. 이 `.task` 번들 전체의 상업 재배포 조건은 출시 전 Google 고지 요건으로 다시 확인 필요 | `public/models/`에 내장 |
