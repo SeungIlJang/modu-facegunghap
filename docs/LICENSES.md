@@ -9,6 +9,7 @@
 | 얼굴 측정·촬영 코드 | 모두의 인성측정(같은 운영자) `faceDetector`, `faceMeasurements`, `faceShapeScore`, `physiognomyScore`, `cameraService`, `autoCapture`, `captureQuality`, `faceProjection`, `platform`, `sw.js` | 같은 운영자의 자체 코드 | 각 파일 머리에 출처와 바꾼 점을 적음 |
 | @mediapipe/tasks-vision 1.2.3 | https://github.com/google-ai-edge/mediapipe | Apache-2.0. 원문은 `licenses/MEDIAPIPE-APACHE-LICENSE.txt`, `public/licenses/` | 얼굴 특징점 검출. `public/wasm/`은 같은 버전 패키지의 WASM 사본 |
 | Face Landmarker 모델 `face_landmarker.task` | https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task (SHA-256 `64184e22…0bc9ff`, 인성측정과 같은 파일) | 모델 카드에 Apache-2.0 표기. 이 `.task` 번들 전체의 상업 재배포 조건은 출시 전 Google 고지 요건으로 다시 확인 필요 | `public/models/`에 내장 |
+| heic-to 1.6.7 (libheif 1.23.7 포함) | https://github.com/hoppergee/heic-to, https://github.com/strukturag/libheif | LGPL-3.0. 상업 이용 가능. 원문은 `licenses/HEIC-TO-LGPL-3.0.txt`, `public/licenses/` | 브라우저와 Android 앱이 직접 열지 못하는 HEIC/HEIF 사진을 기기 안에서 JPEG로 바꿈. 고치지 않은 패키지를 별도 파일(지연 로드 청크)로 두어 LGPL의 교체 가능 요건을 지킴 |
 | Vue 3, vue-router | https://github.com/vuejs/core, https://github.com/vuejs/router | MIT | UI와 라우팅 |
 | Vite, @vitejs/plugin-vue | https://github.com/vitejs/vite, https://github.com/vitejs/vite-plugin-vue | MIT | 빌드 |
 | Capacitor, @capacitor/assets, @capacitor/share, @capacitor/filesystem | https://github.com/ionic-team/capacitor, https://github.com/ionic-team/capacitor-assets, https://github.com/ionic-team/capacitor-plugins | MIT | 앱 셸, 에셋 원본, 앱 안 공유 |

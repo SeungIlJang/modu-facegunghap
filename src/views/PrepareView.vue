@@ -59,7 +59,7 @@ function continueToAnalysis() {
         <div class="stack"><router-link class="button" :to="`/capture/${slot}`">{{ session.people[slot] ? '다시 촬영' : '촬영' }}</router-link><button class="button secondary" :disabled="busy" @click="pick(slot)">사진 선택</button></div>
       </section>
     </div>
-    <input ref="file" type="file" accept="image/*" hidden @change="onFile">
+    <input ref="file" type="file" accept="image/*,.heic,.heif" hidden @change="onFile">
     <button class="button ghost" @click="router.push('/pair-select')">같이 찍은 사진 한 장으로 →</button>
     <div class="two"><label v-for="slot in ['a','b']" :key="slot"><span class="field-label">{{ slot === 'a' ? '첫 번째' : '두 번째' }} 별명</span><input v-model="session.names[slot]" class="field" maxlength="40" placeholder="선택"></label></div>
     <div v-if="busy" class="notice" role="status">사진 속 얼굴을 살펴보는 중이에요. 처음에는 분석 모델을 불러오느라 조금 걸려요.</div>

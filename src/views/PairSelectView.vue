@@ -57,7 +57,7 @@ async function done() {
   <main class="page stack">
     <div><p class="eyebrow">02 · 함께 찍은 사진</p><h1>두 얼굴을 골라 주세요</h1><p class="muted">두 사람이 함께 나온 사진에서 찾은 얼굴을 눌러 첫 번째와 두 번째로 지정해요.</p></div>
     <ConsentNotice v-if="askConsent" @agree="agreed" />
-    <input ref="file" type="file" accept="image/*" hidden @change="onFile">
+    <input ref="file" type="file" accept="image/*,.heic,.heif" hidden @change="onFile">
     <div class="card">
       <div class="face-select-stage">
         <img v-if="group" :src="group.image" alt="고른 사진">

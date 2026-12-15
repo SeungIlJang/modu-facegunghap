@@ -16,6 +16,7 @@ export class PhotoError extends Error {
 
 export const photoMessages = {
   'not-image': '이미지 파일을 골라 주세요.',
+  'unsupported': '이 사진 형식은 열 수 없어요. 휴대폰 사진 앱에서 JPG로 저장하거나 다른 사진을 골라 주세요.',
   'no-face': '얼굴을 찾지 못했어요. 정면 얼굴이 잘 보이는 사진을 골라 주세요.',
   'many-faces': '여러 얼굴이 보여요. 한 사람만 나온 사진을 고르거나, 같이 찍은 사진 한 장으로 골라 주세요.',
   'not-front': '얼굴이 옆이나 위아래로 돌아가 있어요. 정면을 바라보는 사진을 골라 주세요.',
@@ -31,19 +32,45 @@ export function faceBox(points) {
   return { left, top, width: right - left, height: bottom - top }
 }
 
+// Formats a phone camera saves that the web view cannot always open itself. HEIC/HEIF (iPhone, many Android
+// phones) opens in Safari but not in Chrome or the Android app, so it is converted to JPEG on the device first.
+const HEIF_TYPES = /^image\/(heic|heif)(-sequence)?$/i
+const HEIF_NAME = /\.(heic|heif|hif)$/i
+const IMAGE_NAME = /\.(jpe?g|png|webp|gif|bmp|avif|heic|heif|hif)$/i
+// The ISO-BMFF brands of HEIF stills: bytes 4-8 are 'ftyp', 8-12 the brand.
+const HEIF_BRANDS = ['heic', 'heix', 'heim', 'heis', 'hevc', 'hevx', 'mif1', 'msf1', 'mif2']
+async function isHeif(file) {
+  if (HEIF_TYPES.test(file.type) || HEIF_NAME.test(file.name ?? '')) return true
+  const head = new Uint8Array(await file.slice(0, 12).arrayBuffer())
+  const text = String.fromCharCode(...head)
+  return text.slice(4, 8) === 'ftyp' && HEIF_BRANDS.includes(text.slice(8, 12))
+}
+// Some pickers hand over a photo with no type at all, so the name and the contents decide too.
+const looksLikeImage = file => file?.type?.startsWith('image/') || (!file?.type && IMAGE_NAME.test(file?.name ?? ''))
+
+async function openImage(blob) {
+  const url = URL.createObjectURL(blob)
+  try { return await loadImage(url) } finally { URL.revokeObjectURL(url) }
+}
+// The converter (about 3MB, libheif) loads only when a photo needs it, and works in memory like the rest.
+async function heifToJpeg(file) {
+  const { heicTo } = await import('heic-to')
+  return heicTo({ blob: file, type: 'image/jpeg', quality: .92 })
+}
+
 // Reads a chosen file into a canvas no larger than 1280px, in the orientation the user sees (as ai-human-scanner).
+// A format the web view cannot open is converted first; only when that fails too does the user get a message.
 export async function loadPhotoFile(file) {
-  if (!file?.type?.startsWith('image/')) throw new PhotoError('not-image', photoMessages['not-image'])
-  const url = URL.createObjectURL(file)
-  try {
-    const image = await loadImage(url)
-    const scale = Math.min(1, MAX_SIDE / Math.max(image.naturalWidth, image.naturalHeight))
-    const canvas = document.createElement('canvas')
-    canvas.width = Math.round(image.naturalWidth * scale)
-    canvas.height = Math.round(image.naturalHeight * scale)
-    canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height)
-    return canvas
-  } finally { URL.revokeObjectURL(url) }
+  if (!file || (!looksLikeImage(file) && !(await isHeif(file)))) throw new PhotoError('not-image', photoMessages['not-image'])
+  let image = await openImage(file).catch(() => null)
+  if (!image && await isHeif(file)) image = await heifToJpeg(file).then(openImage).catch(() => null)
+  if (!image || !image.naturalWidth) throw new PhotoError('unsupported', photoMessages.unsupported)
+  const scale = Math.min(1, MAX_SIDE / Math.max(image.naturalWidth, image.naturalHeight))
+  const canvas = document.createElement('canvas')
+  canvas.width = Math.round(image.naturalWidth * scale)
+  canvas.height = Math.round(image.naturalHeight * scale)
+  canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height)
+  return canvas
 }
 
 export async function detectFaces(canvas) {
