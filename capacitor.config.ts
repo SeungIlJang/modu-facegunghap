@@ -16,7 +16,9 @@ const config: CapacitorConfig = {
   android: { includePlugins: withoutAds },
   ios: { includePlugins: withoutAds },
   // Over-the-air updates are checked and applied by src/services/liveUpdate.js, never by the plugin on its own.
-  plugins: { CapacitorUpdater: { autoUpdate: false } }
+  // statsUrl and channelUrl are empty so the plugin never reports launches or devices to its maker's servers
+  // (its defaults are plugin.capgo.app). The only update traffic is our own ota/latest.json and the bundle zip.
+  plugins: { CapacitorUpdater: { autoUpdate: false, statsUrl: '', channelUrl: '' } }
 }
 
 export default config

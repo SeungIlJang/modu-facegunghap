@@ -35,6 +35,8 @@
 - 데이터 보안(Google Play)·앱 개인정보(App Store) 설문: 운영자가 수집하는 데이터는 없음. 광고를 켜면 AdMob이 광고 식별자·기기 정보를 수집한다고 적는다. 사진은 기기에서만 처리하고 전송하지 않는다.
 - 스토어 목록이 공개되면 `package.json`의 `playStore.live`, `appStore.live`(와 `appStore.id`)를 `true`로 바꾼다. 그때부터 공유받은 화면에 스토어 버튼이 나온다.
 - 앱 버전: Android는 `android/app/build.gradle`의 `versionCode`·`versionName`, iOS는 Xcode의 Version·Build. 스토어에 올릴 때마다 올린다.
-- Android: Android Studio에서 서명 키를 만들고 AAB를 빌드한다. 서명 키는 잃어버리지 않게 따로 보관한다.
+- 앱을 빌드하기 직전에 항상 `npm run build` 뒤 `npx cap sync`를 한다. `android/`·`ios/` 안의 웹 파일은 저장소에 없고 이때 만들어진다.
+- Android: Android Studio에서 서명 키를 만들고 AAB를 빌드한다. 서명 키는 잃어버리지 않게 따로 보관한다. 이 저장소는 공개이므로 서명 키(`*.jks`, `*.keystore`)와 `keystore.properties`는 올리지 않는다(`android/.gitignore`).
+- 업데이트 플러그인은 `capacitor.config.ts`에서 `statsUrl`·`channelUrl`을 비워 두어 플러그인 제작사 서버로 아무것도 보내지 않는다. 이 두 값을 지우지 않는다.
 - iOS 빌드와 제출에는 Mac(Xcode)과 Apple Developer 계정이 필요하다. 이 PC(Windows)에서는 `ios/` 폴더만 만들어 두었다.
 - 스토어 스크린샷은 실제 사람 사진 대신 동의받은 사진이나 그림으로 찍는다.
