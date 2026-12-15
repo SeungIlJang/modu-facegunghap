@@ -39,4 +39,4 @@
 - Android: Android Studio에서 서명 키를 만들고 AAB를 빌드한다. 서명 키는 잃어버리지 않게 따로 보관한다. 이 저장소는 공개이므로 서명 키(`*.jks`, `*.keystore`)와 `keystore.properties`는 올리지 않는다(`android/.gitignore`).
 - 업데이트 플러그인은 `capacitor.config.ts`에서 `statsUrl`·`channelUrl`을 비워 두어 플러그인 제작사 서버로 아무것도 보내지 않는다. 이 두 값을 지우지 않는다.
 - iOS 빌드와 제출에는 Mac(Xcode)과 Apple Developer 계정이 필요하다. 이 PC(Windows)에서는 `ios/` 폴더만 만들어 두었다.
-- 스토어 스크린샷은 실제 사람 사진 대신 동의받은 사진이나 그림으로 찍는다.
+- 스토어 스크린샷은 실제 사람 사진 대신 동의받은 사진이나 그림으로 찍는다. Google Play용 아이콘(512px), 그래픽 이미지(1024×500), 휴대폰 스크린샷(1080×1920) 5장은 `store/android/`에 있다. 앱 화면이 바뀌면 개발 서버를 켠 채 `node scripts/store-assets.mjs`로 다시 만든다(Edge나 Chrome 필요). 스크린샷은 앱의 얼굴 그림과, 지어낸 측정값을 실제 궁합 규칙에 넣은 결과로 찍는다.
