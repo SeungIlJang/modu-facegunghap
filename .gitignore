@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.npm-cache/
+.chrome-profile/
+.DS_Store
+dist-app/
+.env

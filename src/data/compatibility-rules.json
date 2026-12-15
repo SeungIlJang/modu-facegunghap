@@ -1,0 +1,831 @@
+{
+ "_about": "모두의 관상궁합의 궁합 규칙. docs/COMPATIBILITY_RULES.md를 옮긴 것이며, 규칙·가중치·상수는 모두 앱이 정한 놀이 규칙이다. 옛 관상서의 내용이 아니다. 상수는 scripts/distribution.mjs로 정한다.",
+ "categories": [
+  {
+   "key": "love",
+   "label": "연애"
+  },
+  {
+   "key": "business",
+   "label": "사업"
+  },
+  {
+   "key": "friends",
+   "label": "친구"
+  },
+  {
+   "key": "family",
+   "label": "가족"
+  }
+ ],
+ "traits": [
+  {
+   "key": "kindness",
+   "label": "착함"
+  },
+  {
+   "key": "mischief",
+   "label": "짓궂음"
+  },
+  {
+   "key": "wit",
+   "label": "잔머리"
+  },
+  {
+   "key": "stubborn",
+   "label": "고집"
+  },
+  {
+   "key": "swagger",
+   "label": "허세"
+  },
+  {
+   "key": "jealousy",
+   "label": "질투"
+  },
+  {
+   "key": "humor",
+   "label": "유머"
+  },
+  {
+   "key": "loyalty",
+   "label": "의리"
+  },
+  {
+   "key": "greed",
+   "label": "욕심"
+  },
+  {
+   "key": "lazy",
+   "label": "게으름"
+  },
+  {
+   "key": "pride",
+   "label": "자존심"
+  },
+  {
+   "key": "innocence",
+   "label": "순수함"
+  },
+  {
+   "key": "playful",
+   "label": "장난기"
+  },
+  {
+   "key": "romance",
+   "label": "로맨틱"
+  },
+  {
+   "key": "lies",
+   "label": "말 보태기"
+  }
+ ],
+ "fortunes": [
+  {
+   "key": "wealth",
+   "label": "재물운"
+  },
+  {
+   "key": "career",
+   "label": "출세운"
+  },
+  {
+   "key": "power",
+   "label": "권세운"
+  },
+  {
+   "key": "lateLuck",
+   "label": "말년운"
+  },
+  {
+   "key": "people",
+   "label": "인복"
+  }
+ ],
+ "kinds": [
+  {
+   "key": "similar",
+   "label": "닮음"
+  },
+  {
+   "key": "both",
+   "label": "둘 다 있어야"
+  },
+  {
+   "key": "bothHigh",
+   "label": "함께 높음"
+  },
+  {
+   "key": "clash",
+   "label": "충돌"
+  },
+  {
+   "key": "eitherHigh",
+   "label": "한쪽 주의"
+  },
+  {
+   "key": "opposite",
+   "label": "엇갈림"
+  },
+  {
+   "key": "crossBoost",
+   "label": "교차 보완"
+  },
+  {
+   "key": "crossWarn",
+   "label": "교차 주의"
+  }
+ ],
+ "axes": [
+  {
+   "key": "heart",
+   "label": "마음씨",
+   "weights": {
+    "love": 2,
+    "business": 1,
+    "friends": 2,
+    "family": 3
+   }
+  },
+  {
+   "key": "trust",
+   "label": "믿음",
+   "weights": {
+    "love": 3,
+    "business": 3,
+    "friends": 2,
+    "family": 2
+   }
+  },
+  {
+   "key": "tug",
+   "label": "기싸움",
+   "weights": {
+    "love": 2,
+    "business": 2,
+    "friends": 1,
+    "family": 3
+   }
+  },
+  {
+   "key": "fun",
+   "label": "흥",
+   "weights": {
+    "love": 3,
+    "business": 1,
+    "friends": 3,
+    "family": 2
+   }
+  },
+  {
+   "key": "life",
+   "label": "살림",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 1,
+    "family": 1
+   }
+  },
+  {
+   "key": "luck",
+   "label": "운",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 1,
+    "family": 2
+   }
+  }
+ ],
+ "rules": [
+  {
+   "id": "S01",
+   "axis": "heart",
+   "name": "서로 봐주기",
+   "inputs": [
+    "kindness"
+   ],
+   "kind": "both",
+   "weights": {
+    "love": 3,
+    "business": 1,
+    "friends": 2,
+    "family": 3
+   },
+   "gist": {
+    "good": "둘 다 먼저 양보하는 편이라 다툼이 짧다",
+    "caution": "한 사람만 계속 참게 된다",
+    "cautionLow": "둘 다 먼저 굽히지 않아 다툼이 길어진다"
+   }
+  },
+  {
+   "id": "S02",
+   "axis": "heart",
+   "name": "골탕 먹이기",
+   "inputs": [
+    "mischief"
+   ],
+   "kind": "clash",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "caution": "서로 한 수 더 두려다 일이 커진다"
+   }
+  },
+  {
+   "id": "S03",
+   "axis": "heart",
+   "name": "믿는 사람과 꾀 내는 사람",
+   "inputs": [
+    "innocence",
+    "wit"
+   ],
+   "kind": "crossBoost",
+   "weights": {
+    "love": 1,
+    "business": 2,
+    "friends": 1,
+    "family": 1
+   },
+   "gist": {
+    "good": "한 명은 길을 찾고 한 명은 끝까지 믿고 따라간다"
+   }
+  },
+  {
+   "id": "S04",
+   "axis": "heart",
+   "name": "다 믿어 버리기",
+   "inputs": [
+    "innocence",
+    "lies"
+   ],
+   "kind": "crossWarn",
+   "weights": {
+    "love": 2,
+    "business": 3,
+    "friends": 1,
+    "family": 1
+   },
+   "gist": {
+    "caution": "한 명은 말을 보태고 한 명은 그대로 믿는다. 중요한 약속은 적어 두기"
+   }
+  },
+  {
+   "id": "S05",
+   "axis": "trust",
+   "name": "끝까지 가는 사이",
+   "inputs": [
+    "loyalty"
+   ],
+   "kind": "both",
+   "weights": {
+    "love": 3,
+    "business": 3,
+    "friends": 3,
+    "family": 2
+   },
+   "gist": {
+    "good": "한번 맺은 사이를 둘 다 쉽게 놓지 않는다",
+    "caution": "챙기는 쪽과 받기만 하는 쪽이 나뉜다",
+    "cautionLow": "둘 다 먼저 챙기는 편이 아니라 연락이 뜸해지기 쉽다. 만날 날을 미리 정해 두기"
+   }
+  },
+  {
+   "id": "S06",
+   "axis": "trust",
+   "name": "말 보태기",
+   "inputs": [
+    "lies"
+   ],
+   "kind": "eitherHigh",
+   "weights": {
+    "love": 2,
+    "business": 3,
+    "friends": 1,
+    "family": 1
+   },
+   "gist": {
+    "good": "둘 다 있는 그대로 말하는 편이라 오해가 적다",
+    "caution": "말이 부풀려지기 쉽다. 숫자와 날짜는 확인하기"
+   }
+  },
+  {
+   "id": "S07",
+   "axis": "trust",
+   "name": "질투",
+   "inputs": [
+    "jealousy"
+   ],
+   "kind": "eitherHigh",
+   "weights": {
+    "love": 3,
+    "business": 1,
+    "friends": 1,
+    "family": 1
+   },
+   "gist": {
+    "good": "서로 풀어 주는 편이라 숨 쉴 틈이 있다",
+    "caution": "사소한 일에 서운함이 쌓인다. 미리 말해 주기"
+   }
+  },
+  {
+   "id": "S08",
+   "axis": "trust",
+   "name": "눈에 띄는 사람과 지켜보는 사람",
+   "inputs": [
+    "jealousy",
+    "swagger"
+   ],
+   "kind": "crossWarn",
+   "weights": {
+    "love": 3,
+    "business": 0,
+    "friends": 1,
+    "family": 0
+   },
+   "gist": {
+    "caution": "한 명은 나서기를 좋아하고 한 명은 그게 신경 쓰인다"
+   }
+  },
+  {
+   "id": "S09",
+   "axis": "tug",
+   "name": "누가 정할까",
+   "inputs": [
+    "stubborn"
+   ],
+   "kind": "opposite",
+   "weights": {
+    "love": 3,
+    "business": 3,
+    "friends": 2,
+    "family": 3
+   },
+   "gist": {
+    "good": "한 명이 정하고 한 명이 맞춰 줘서 결정이 빠르다",
+    "caution": "둘 다 세면 한 치도 안 물러난다",
+    "cautionLow": "둘 다 약하면 메뉴 하나도 못 정한다"
+   }
+  },
+  {
+   "id": "S10",
+   "axis": "tug",
+   "name": "먼저 사과하기",
+   "inputs": [
+    "pride"
+   ],
+   "kind": "clash",
+   "weights": {
+    "love": 3,
+    "business": 2,
+    "friends": 2,
+    "family": 2
+   },
+   "gist": {
+    "caution": "다투면 둘 다 먼저 연락하지 않는다. 사과 순서를 정해 두기"
+   }
+  },
+  {
+   "id": "S11",
+   "axis": "tug",
+   "name": "장난과 자존심",
+   "inputs": [
+    "playful",
+    "pride"
+   ],
+   "kind": "crossWarn",
+   "weights": {
+    "love": 2,
+    "business": 1,
+    "friends": 2,
+    "family": 2
+   },
+   "gist": {
+    "caution": "한 명의 장난이 다른 한 명에게는 놀림으로 들린다"
+   }
+  },
+  {
+   "id": "F04",
+   "axis": "tug",
+   "name": "우두머리 둘",
+   "inputs": [
+    "power"
+   ],
+   "kind": "clash",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 1,
+    "family": 2
+   },
+   "gist": {
+    "caution": "둘 다 앞에 서려는 상이다. 맡을 일을 나누기"
+   }
+  },
+  {
+   "id": "S12",
+   "axis": "fun",
+   "name": "웃음 코드",
+   "inputs": [
+    "humor"
+   ],
+   "kind": "similar",
+   "weights": {
+    "love": 3,
+    "business": 1,
+    "friends": 3,
+    "family": 2
+   },
+   "gist": {
+    "good": "같은 데서 웃는다",
+    "caution": "한 명의 농담이 다른 한 명에게는 썰렁하다"
+   }
+  },
+  {
+   "id": "S13",
+   "axis": "fun",
+   "name": "장난 수위",
+   "inputs": [
+    "playful"
+   ],
+   "kind": "similar",
+   "weights": {
+    "love": 2,
+    "business": 0,
+    "friends": 3,
+    "family": 1
+   },
+   "gist": {
+    "good": "장난을 주고받는 수위가 맞는다",
+    "caution": "한 명은 더 놀자 하고 한 명은 그만하자 한다"
+   }
+  },
+  {
+   "id": "S14",
+   "axis": "fun",
+   "name": "분위기 챙기기",
+   "inputs": [
+    "romance"
+   ],
+   "kind": "similar",
+   "weights": {
+    "love": 3,
+    "business": 0,
+    "friends": 0,
+    "family": 0
+   },
+   "gist": {
+    "good": "기념일을 챙기는 정도가 비슷하다",
+    "caution": "한 명만 이벤트를 준비하고 서운해한다"
+   }
+  },
+  {
+   "id": "S15",
+   "axis": "fun",
+   "name": "허풍 받아 주기",
+   "inputs": [
+    "swagger",
+    "humor"
+   ],
+   "kind": "crossBoost",
+   "weights": {
+    "love": 1,
+    "business": 0,
+    "friends": 3,
+    "family": 1
+   },
+   "gist": {
+    "good": "한 명의 큰소리를 다른 한 명이 웃음으로 받아 준다"
+   }
+  },
+  {
+   "id": "S16",
+   "axis": "fun",
+   "name": "쉬는 방식",
+   "inputs": [
+    "lazy"
+   ],
+   "kind": "similar",
+   "weights": {
+    "love": 2,
+    "business": 0,
+    "friends": 2,
+    "family": 2
+   },
+   "gist": {
+    "good": "쉬는 날 보내는 방식이 같다",
+    "caution": "한 명은 나가자 하고 한 명은 눕자 한다"
+   }
+  },
+  {
+   "id": "S17",
+   "axis": "life",
+   "name": "목표의 크기",
+   "inputs": [
+    "greed"
+   ],
+   "kind": "similar",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "good": "바라는 크기가 비슷해 속도가 맞는다",
+    "caution": "한 명은 키우자 하고 한 명은 이만하면 됐다 한다"
+   }
+  },
+  {
+   "id": "S18",
+   "axis": "life",
+   "name": "일 미루기",
+   "inputs": [
+    "lazy"
+   ],
+   "kind": "eitherHigh",
+   "weights": {
+    "love": 0,
+    "business": 3,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "good": "둘 다 미루지 않아 일이 밀리지 않는다",
+    "caution": "미루는 일이 생긴다. 마감과 담당을 정해 두기"
+   }
+  },
+  {
+   "id": "S19",
+   "axis": "life",
+   "name": "머리 맞대기",
+   "inputs": [
+    "wit"
+   ],
+   "kind": "bothHigh",
+   "weights": {
+    "love": 0,
+    "business": 2,
+    "friends": 1,
+    "family": 0
+   },
+   "gist": {
+    "good": "둘 다 수가 빨라 막힌 일도 길을 찾는다"
+   }
+  },
+  {
+   "id": "S20",
+   "axis": "life",
+   "name": "씀씀이",
+   "inputs": [
+    "swagger"
+   ],
+   "kind": "clash",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "caution": "둘 다 통 크게 쓰는 편이다. 쓸 돈의 한도를 정해 두기"
+   }
+  },
+  {
+   "id": "S21",
+   "axis": "life",
+   "name": "벌이와 사람",
+   "inputs": [
+    "greed",
+    "kindness"
+   ],
+   "kind": "crossBoost",
+   "weights": {
+    "love": 0,
+    "business": 2,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "good": "한 명은 몫을 챙기고 한 명은 사람을 챙긴다"
+   }
+  },
+  {
+   "id": "F01",
+   "axis": "luck",
+   "name": "버는 사람과 이끄는 사람",
+   "inputs": [
+    "wealth",
+    "power"
+   ],
+   "kind": "crossBoost",
+   "weights": {
+    "love": 1,
+    "business": 3,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "good": "한 명은 벌고 한 명은 사람을 이끈다"
+   }
+  },
+  {
+   "id": "F02",
+   "axis": "luck",
+   "name": "재물이 모이는 사이",
+   "inputs": [
+    "wealth"
+   ],
+   "kind": "bothHigh",
+   "weights": {
+    "love": 2,
+    "business": 3,
+    "friends": 0,
+    "family": 2
+   },
+   "gist": {
+    "good": "둘 다 재물이 따르는 상이라 모으는 재미가 있다"
+   }
+  },
+  {
+   "id": "F03",
+   "axis": "luck",
+   "name": "앞에 서는 사람과 사람을 모으는 사람",
+   "inputs": [
+    "career",
+    "people"
+   ],
+   "kind": "crossBoost",
+   "weights": {
+    "love": 0,
+    "business": 3,
+    "friends": 1,
+    "family": 0
+   },
+   "gist": {
+    "good": "한 명은 이름을 알리고 한 명은 사람을 붙인다"
+   }
+  },
+  {
+   "id": "F05",
+   "axis": "luck",
+   "name": "주변이 돕는 사이",
+   "inputs": [
+    "people"
+   ],
+   "kind": "bothHigh",
+   "weights": {
+    "love": 2,
+    "business": 2,
+    "friends": 3,
+    "family": 2
+   },
+   "gist": {
+    "good": "둘 다 사람이 따르는 상이라 도와주는 이가 많다"
+   }
+  },
+  {
+   "id": "F06",
+   "axis": "luck",
+   "name": "갈수록 좋아지는 사이",
+   "inputs": [
+    "lateLuck"
+   ],
+   "kind": "bothHigh",
+   "weights": {
+    "love": 3,
+    "business": 2,
+    "friends": 2,
+    "family": 3
+   },
+   "gist": {
+    "good": "둘 다 뒤로 갈수록 풀리는 상이라 오래 볼수록 좋다"
+   }
+  },
+  {
+   "id": "F07",
+   "axis": "luck",
+   "name": "번갈아 끌어 주기",
+   "inputs": [
+    "career",
+    "lateLuck"
+   ],
+   "kind": "crossBoost",
+   "weights": {
+    "love": 1,
+    "business": 2,
+    "friends": 0,
+    "family": 1
+   },
+   "gist": {
+    "good": "한 명이 먼저 자리를 잡고 다른 한 명이 뒤를 받친다"
+   }
+  }
+ ],
+ "constants": {
+  "_note": "scripts/distribution.mjs로 정함. 근거는 docs/DISTRIBUTION.md",
+  "spread": {
+   "kindness": 0.36,
+   "mischief": 0.36,
+   "wit": 0.44,
+   "stubborn": 0.41,
+   "swagger": 0.51,
+   "jealousy": 0.45,
+   "humor": 0.52,
+   "loyalty": 0.44,
+   "greed": 0.54,
+   "lazy": 0.43,
+   "pride": 0.42,
+   "innocence": 0.39,
+   "playful": 0.48,
+   "romance": 0.51,
+   "lies": 0.46,
+   "wealth": 0.54,
+   "career": 0.42,
+   "power": 0.63,
+   "lateLuck": 0.54,
+   "people": 0.66
+  },
+  "similarWidth": 0.49,
+  "eitherHighOffset": 0.27,
+  "oppositeBothLow": 0.5,
+  "tCenter": {
+   "love": -0.039,
+   "business": 0.011,
+   "friends": 0.011,
+   "family": -0.008
+  },
+  "tScale": {
+   "love": 0.308,
+   "business": 0.28,
+   "friends": 0.333,
+   "family": 0.304
+  },
+  "minContribution": 0.025,
+  "minListStrength": 0.2,
+  "lockedMax": 4,
+  "bothOffset": 0.26,
+  "ruleScale": {
+   "S01": 0.74,
+   "S02": 0.35,
+   "S03": 0.55,
+   "S04": 0.54,
+   "S05": 0.74,
+   "S06": 0.73,
+   "S07": 0.73,
+   "S08": 0.5,
+   "S09": 0.49,
+   "S10": 0.4,
+   "S11": 0.54,
+   "F04": 0.4,
+   "S12": 1,
+   "S13": 1,
+   "S14": 1,
+   "S15": 0.51,
+   "S16": 1,
+   "S17": 1,
+   "S18": 0.73,
+   "S19": 0.42,
+   "S20": 0.39,
+   "S21": 0.55,
+   "F01": 0.5,
+   "F02": 0.39,
+   "F03": 0.52,
+   "F05": 0.41,
+   "F06": 0.39,
+   "F07": 0.52
+  }
+ },
+ "grades": [
+  {
+   "level": 5,
+   "min": 88,
+   "name": "찰떡궁합"
+  },
+  {
+   "level": 4,
+   "min": 69,
+   "name": "척척궁합"
+  },
+  {
+   "level": 3,
+   "min": 49,
+   "name": "맞춰 가는 궁합"
+  },
+  {
+   "level": 2,
+   "min": 34,
+   "name": "티격태격 궁합"
+  },
+  {
+   "level": 1,
+   "min": 20,
+   "name": "극과 극 궁합"
+  }
+ ]
+}

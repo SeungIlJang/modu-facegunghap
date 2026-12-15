@@ -1,0 +1,6076 @@
+{
+  "_mock": true,
+  "_note": "모든 풀이 문구는 임시입니다. 실제 궁합 계산이나 풀이가 아닙니다.",
+  "persons": {
+    "a": {
+      "id": "a",
+      "photoId": "a",
+      "portrait": "/art/face-a.svg",
+      "scores": {
+        "readings": [
+          {
+            "key": "browGap",
+            "part": "눈썹",
+            "title": "인당(印堂) · 눈썹 사이",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "눈썹 사이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 35,
+            "quote": "要豐闊平正，兩眉舒展",
+            "reference": "《신상전편(神相全編)》 권4 〈相印堂〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "browLength",
+            "part": "눈썹",
+            "title": "눈썹 길이",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "눈썹 길이 / 눈 길이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 42,
+            "quote": "眉短於目，心性孤獨",
+            "reference": "《신상전편(神相全編)》 권3 〈論眉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "browTilt",
+            "part": "눈썹",
+            "title": "눈썹 기울기",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "눈썹 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 49
+          },
+          {
+            "key": "eyeLength",
+            "part": "눈",
+            "title": "눈 길이",
+            "band": "high",
+            "bandLabel": "긴 편",
+            "measurement": "눈 길이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 56,
+            "quote": "眼長而深，光潤者大貴",
+            "reference": "《신상전편(神相全編)》 권3 〈相目論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "eyeTilt",
+            "part": "눈",
+            "title": "눈꼬리",
+            "band": "low",
+            "bandLabel": "내려간 편",
+            "measurement": "눈꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 63
+          },
+          {
+            "key": "noseLength",
+            "part": "코",
+            "title": "코 길이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "코 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 70
+          },
+          {
+            "key": "noseWidth",
+            "part": "코",
+            "title": "준두(準頭) · 코끝과 콧방울",
+            "band": "high",
+            "bandLabel": "넉넉한 편",
+            "measurement": "콧방울 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 77,
+            "quote": "準頭豐大與人無害",
+            "reference": "《신상전편(神相全編)》 권4 〈相鼻〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "mouthWidth",
+            "part": "입",
+            "title": "입 크기",
+            "band": "low",
+            "bandLabel": "작은 편",
+            "measurement": "입 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 84,
+            "quote": "口小而短者貧",
+            "reference": "《신상전편(神相全編)》 권4 〈相口〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "lipThickness",
+            "part": "입",
+            "title": "입술 두께",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "입술 두께 / 입 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 36
+          },
+          {
+            "key": "mouthTilt",
+            "part": "입",
+            "title": "입꼬리",
+            "band": "high",
+            "bandLabel": "올라간 편",
+            "measurement": "입꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 43,
+            "quote": "形如角弓者主官祿",
+            "reference": "《신상전편(神相全編)》 권4 〈相口〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "philtrum",
+            "part": "입",
+            "title": "인중(人中)",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "인중 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 50,
+            "quote": "是以欲長而不欲縮",
+            "reference": "《신상전편(神相全編)》 권4 〈人中論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "upperFace",
+            "part": "이마",
+            "title": "상정(上停) · 이마 높이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "이마 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 57
+          },
+          {
+            "key": "foreheadWidth",
+            "part": "이마",
+            "title": "천정(天庭) · 이마 너비",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "이마 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 64,
+            "quote": "額為天，欲闊而圓，名曰有天者貴",
+            "reference": "《신상전편(神相全編)》 권2 〈三才三停論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          },
+          {
+            "key": "midFace",
+            "part": "삼정",
+            "title": "중정(中停) · 눈썹에서 코끝",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "가운데 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 71,
+            "quote": "中停短促褊塌者，主不仁不義，智識短少",
+            "reference": "《신상전편(神相全編)》 권1 〈面三停〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "jawWidth",
+            "part": "턱",
+            "title": "지각(地閣) · 턱 너비",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "턱 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 78
+          },
+          {
+            "key": "cheekWidth",
+            "part": "광대",
+            "title": "관골(顴骨) · 광대",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "광대 너비 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 85,
+            "quote": "面上有骨卓起，名為顴骨，主權勢",
+            "reference": "《신상전편(神相全編)》 권1 〈相骨〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "thirdsBalance",
+            "part": "삼정",
+            "title": "삼정(三停)의 균형",
+            "band": "low",
+            "bandLabel": "치우친 편",
+            "measurement": "상·중·하 비율 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 37,
+            "quote": "三停皆稱，乃為上相之人矣",
+            "reference": "《신상전편(神相全編)》 권1 〈面三停〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "symmetry",
+            "part": "전체",
+            "title": "오악(五嶽)의 조응 · 좌우 균형",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "좌우 균형 점수 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 44
+          }
+        ],
+        "highlights": [
+          {
+            "label": "인성 점수",
+            "value": 46,
+            "unit": "점"
+          }
+        ],
+        "additional": [
+          {
+            "key": "kindness",
+            "label": "인성 점수",
+            "value": 46,
+            "unit": "점"
+          },
+          {
+            "key": "mischief",
+            "label": "못된 지수",
+            "value": 63,
+            "unit": "점"
+          },
+          {
+            "key": "wit",
+            "label": "잔머리 지수",
+            "value": 80,
+            "unit": "점"
+          },
+          {
+            "key": "stubborn",
+            "label": "고집 지수",
+            "value": 54,
+            "unit": "점"
+          },
+          {
+            "key": "swagger",
+            "label": "허세 지수",
+            "value": 71,
+            "unit": "점"
+          },
+          {
+            "key": "flirt",
+            "label": "바람둥이 지수",
+            "value": 88,
+            "unit": "점"
+          },
+          {
+            "key": "jealousy",
+            "label": "질투 지수",
+            "value": 62,
+            "unit": "점"
+          },
+          {
+            "key": "humor",
+            "label": "유머 지수",
+            "value": 79,
+            "unit": "점"
+          },
+          {
+            "key": "loyalty",
+            "label": "의리 지수",
+            "value": 53,
+            "unit": "점"
+          },
+          {
+            "key": "greed",
+            "label": "욕심 지수",
+            "value": 70,
+            "unit": "점"
+          },
+          {
+            "key": "lazy",
+            "label": "게으름 지수",
+            "value": 87,
+            "unit": "점"
+          },
+          {
+            "key": "pride",
+            "label": "자존심 지수",
+            "value": 61,
+            "unit": "점"
+          },
+          {
+            "key": "innocence",
+            "label": "순수함 지수",
+            "value": 78,
+            "unit": "점"
+          },
+          {
+            "key": "playful",
+            "label": "장난꾸러기 지수",
+            "value": 52,
+            "unit": "점"
+          },
+          {
+            "key": "romance",
+            "label": "로맨틱 지수",
+            "value": 69,
+            "unit": "점"
+          }
+        ],
+        "fortune": {
+          "key": "people",
+          "name": "인복",
+          "reading": "임시 풀이"
+        },
+        "caution": {
+          "key": "none",
+          "name": "살펴볼 점",
+          "reading": "임시 풀이"
+        },
+        "wealth": {
+          "title": "재물운",
+          "name": "고른 편",
+          "parts": []
+        },
+        "palaces": {
+          "title": "관상 부위",
+          "items": [],
+          "excluded": []
+        },
+        "grade": {
+          "grade": "B"
+        },
+        "traits": {
+          "kindness": 46,
+          "mischief": 63,
+          "wit": 80,
+          "stubborn": 54,
+          "swagger": 71,
+          "flirt": 88,
+          "jealousy": 62,
+          "humor": 79,
+          "loyalty": 53,
+          "greed": 70,
+          "lazy": 87,
+          "pride": 61,
+          "innocence": 78,
+          "playful": 52,
+          "romance": 69
+        },
+        "fortunes": {
+          "wealth": 52,
+          "career": 61,
+          "power": 54,
+          "later": 63,
+          "people": 72
+        }
+      }
+    },
+    "b": {
+      "id": "b",
+      "photoId": "b",
+      "portrait": "/art/face-b.svg",
+      "scores": {
+        "readings": [
+          {
+            "key": "browGap",
+            "part": "눈썹",
+            "title": "인당(印堂) · 눈썹 사이",
+            "band": "low",
+            "bandLabel": "좁은 편",
+            "measurement": "눈썹 사이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 35,
+            "quote": "眉頭交者貧薄",
+            "reference": "《신상전편(神相全編)》 권3 〈論眉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "browLength",
+            "part": "눈썹",
+            "title": "눈썹 길이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "눈썹 길이 / 눈 길이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 42
+          },
+          {
+            "key": "browTilt",
+            "part": "눈썹",
+            "title": "눈썹 기울기",
+            "band": "high",
+            "bandLabel": "올라간 편",
+            "measurement": "눈썹 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 49,
+            "quote": "昂者氣剛",
+            "reference": "《신상전편(神相全編)》 권3 〈論眉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "eyeLength",
+            "part": "눈",
+            "title": "눈 길이",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "눈 길이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 56,
+            "quote": "短小者愚賤",
+            "reference": "《신상전편(神相全編)》 권3 〈相目論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "eyeTilt",
+            "part": "눈",
+            "title": "눈꼬리",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "눈꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 63
+          },
+          {
+            "key": "noseLength",
+            "part": "코",
+            "title": "코 길이",
+            "band": "high",
+            "bandLabel": "긴 편",
+            "measurement": "코 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 70,
+            "quote": "鼻長有壽百年過",
+            "reference": "《신상전편(神相全編)》 권4 〈相鼻〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "noseWidth",
+            "part": "코",
+            "title": "준두(準頭) · 코끝과 콧방울",
+            "band": "low",
+            "bandLabel": "좁은 편",
+            "measurement": "콧방울 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 77,
+            "quote": "準頭尖細好為奸計",
+            "reference": "《신상전편(神相全編)》 권4 〈相鼻〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "mouthWidth",
+            "part": "입",
+            "title": "입 크기",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "입 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 84
+          },
+          {
+            "key": "lipThickness",
+            "part": "입",
+            "title": "입술 두께",
+            "band": "high",
+            "bandLabel": "도톰한 편",
+            "measurement": "입술 두께 / 입 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 36,
+            "quote": "上下俱厚者，忠信之人",
+            "reference": "《신상전편(神相全編)》 권4 〈論脣〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "mouthTilt",
+            "part": "입",
+            "title": "입꼬리",
+            "band": "low",
+            "bandLabel": "내려간 편",
+            "measurement": "입꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 43,
+            "quote": "水星偏陷兩頭垂",
+            "reference": "《신상전편(神相全編)》 권2 〈五曰口為出納官〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          },
+          {
+            "key": "philtrum",
+            "part": "입",
+            "title": "인중(人中)",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "인중 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 50
+          },
+          {
+            "key": "upperFace",
+            "part": "이마",
+            "title": "상정(上停) · 이마 높이",
+            "band": "high",
+            "bandLabel": "높은 편",
+            "measurement": "이마 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 57,
+            "quote": "上停長而豐隆，方而廣闊者，主貴也",
+            "reference": "《신상전편(神相全編)》 권1 〈面三停〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "foreheadWidth",
+            "part": "이마",
+            "title": "천정(天庭) · 이마 너비",
+            "band": "low",
+            "bandLabel": "좁은 편",
+            "measurement": "이마 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 64,
+            "quote": "上尖者不利",
+            "reference": "《신상전편(神相全編)》 권3 〈相面〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "midFace",
+            "part": "삼정",
+            "title": "중정(中停) · 눈썹에서 코끝",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "가운데 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 71
+          },
+          {
+            "key": "jawWidth",
+            "part": "턱",
+            "title": "지각(地閣) · 턱 너비",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "턱 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 78,
+            "quote": "頦為地，欲方而闊，名曰有地者富",
+            "reference": "《신상전편(神相全編)》 권2 〈三才三停論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          },
+          {
+            "key": "cheekWidth",
+            "part": "광대",
+            "title": "관골(顴骨) · 광대",
+            "band": "low",
+            "bandLabel": "좁은 편",
+            "measurement": "광대 너비 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 85,
+            "quote": "若肉大骨藏，則無權衡",
+            "reference": "《신상전편(神相全編)》 권1 〈論骨肉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "thirdsBalance",
+            "part": "삼정",
+            "title": "삼정(三停)의 균형",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "상·중·하 비율 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 37
+          },
+          {
+            "key": "symmetry",
+            "part": "전체",
+            "title": "오악(五嶽)의 조응 · 좌우 균형",
+            "band": "high",
+            "bandLabel": "고른 편",
+            "measurement": "좌우 균형 점수 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 44,
+            "quote": "五嶽須要相朝",
+            "reference": "《신상전편(神相全編)》 권2 〈五嶽〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          }
+        ],
+        "highlights": [
+          {
+            "label": "인성 점수",
+            "value": 69,
+            "unit": "점"
+          }
+        ],
+        "additional": [
+          {
+            "key": "kindness",
+            "label": "인성 점수",
+            "value": 69,
+            "unit": "점"
+          },
+          {
+            "key": "mischief",
+            "label": "못된 지수",
+            "value": 86,
+            "unit": "점"
+          },
+          {
+            "key": "wit",
+            "label": "잔머리 지수",
+            "value": 60,
+            "unit": "점"
+          },
+          {
+            "key": "stubborn",
+            "label": "고집 지수",
+            "value": 77,
+            "unit": "점"
+          },
+          {
+            "key": "swagger",
+            "label": "허세 지수",
+            "value": 51,
+            "unit": "점"
+          },
+          {
+            "key": "flirt",
+            "label": "바람둥이 지수",
+            "value": 68,
+            "unit": "점"
+          },
+          {
+            "key": "jealousy",
+            "label": "질투 지수",
+            "value": 85,
+            "unit": "점"
+          },
+          {
+            "key": "humor",
+            "label": "유머 지수",
+            "value": 59,
+            "unit": "점"
+          },
+          {
+            "key": "loyalty",
+            "label": "의리 지수",
+            "value": 76,
+            "unit": "점"
+          },
+          {
+            "key": "greed",
+            "label": "욕심 지수",
+            "value": 50,
+            "unit": "점"
+          },
+          {
+            "key": "lazy",
+            "label": "게으름 지수",
+            "value": 67,
+            "unit": "점"
+          },
+          {
+            "key": "pride",
+            "label": "자존심 지수",
+            "value": 84,
+            "unit": "점"
+          },
+          {
+            "key": "innocence",
+            "label": "순수함 지수",
+            "value": 58,
+            "unit": "점"
+          },
+          {
+            "key": "playful",
+            "label": "장난꾸러기 지수",
+            "value": 75,
+            "unit": "점"
+          },
+          {
+            "key": "romance",
+            "label": "로맨틱 지수",
+            "value": 49,
+            "unit": "점"
+          }
+        ],
+        "fortune": {
+          "key": "people",
+          "name": "인복",
+          "reading": "임시 풀이"
+        },
+        "caution": {
+          "key": "none",
+          "name": "살펴볼 점",
+          "reading": "임시 풀이"
+        },
+        "wealth": {
+          "title": "재물운",
+          "name": "고른 편",
+          "parts": []
+        },
+        "palaces": {
+          "title": "관상 부위",
+          "items": [],
+          "excluded": []
+        },
+        "grade": {
+          "grade": "B"
+        },
+        "traits": {
+          "kindness": 69,
+          "mischief": 86,
+          "wit": 60,
+          "stubborn": 77,
+          "swagger": 51,
+          "flirt": 68,
+          "jealousy": 85,
+          "humor": 59,
+          "loyalty": 76,
+          "greed": 50,
+          "lazy": 67,
+          "pride": 84,
+          "innocence": 58,
+          "playful": 75,
+          "romance": 49
+        },
+        "fortunes": {
+          "wealth": 57,
+          "career": 58,
+          "power": 58,
+          "later": 61,
+          "people": 67
+        }
+      }
+    },
+    "c": {
+      "id": "c",
+      "photoId": "c",
+      "portrait": "/art/face-c.svg",
+      "scores": {
+        "readings": [
+          {
+            "key": "browGap",
+            "part": "눈썹",
+            "title": "인당(印堂) · 눈썹 사이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "눈썹 사이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 35
+          },
+          {
+            "key": "browLength",
+            "part": "눈썹",
+            "title": "눈썹 길이",
+            "band": "high",
+            "bandLabel": "긴 편",
+            "measurement": "눈썹 길이 / 눈 길이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 42,
+            "quote": "眉長過目，忠直有祿",
+            "reference": "《신상전편(神相全編)》 권3 〈論眉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "browTilt",
+            "part": "눈썹",
+            "title": "눈썹 기울기",
+            "band": "low",
+            "bandLabel": "내려간 편",
+            "measurement": "눈썹 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 49,
+            "quote": "尾垂眼者性懦",
+            "reference": "《신상전편(神相全編)》 권3 〈論眉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "eyeLength",
+            "part": "눈",
+            "title": "눈 길이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "눈 길이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 56
+          },
+          {
+            "key": "eyeTilt",
+            "part": "눈",
+            "title": "눈꼬리",
+            "band": "high",
+            "bandLabel": "올라간 편",
+            "measurement": "눈꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 63,
+            "quote": "卓起者性急",
+            "reference": "《신상전편(神相全編)》 권3 〈相目論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "noseLength",
+            "part": "코",
+            "title": "코 길이",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "코 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 70,
+            "quote": "若還短促，未敢許榮昌",
+            "reference": "《신상전편(神相全編)》 권2 〈四曰鼻為審辨官〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          },
+          {
+            "key": "noseWidth",
+            "part": "코",
+            "title": "준두(準頭) · 코끝과 콧방울",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "콧방울 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 77
+          },
+          {
+            "key": "mouthWidth",
+            "part": "입",
+            "title": "입 크기",
+            "band": "high",
+            "bandLabel": "큰 편",
+            "measurement": "입 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 84,
+            "quote": "口闊而豐，食祿萬鍾",
+            "reference": "《신상전편(神相全編)》 권4 〈相口〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "lipThickness",
+            "part": "입",
+            "title": "입술 두께",
+            "band": "low",
+            "bandLabel": "얇은 편",
+            "measurement": "입술 두께 / 입 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 36,
+            "quote": "上下俱薄者，妄語",
+            "reference": "《신상전편(神相全編)》 권4 〈論脣〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "mouthTilt",
+            "part": "입",
+            "title": "입꼬리",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "입꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 43
+          },
+          {
+            "key": "philtrum",
+            "part": "입",
+            "title": "인중(人中)",
+            "band": "high",
+            "bandLabel": "긴 편",
+            "measurement": "인중 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 50,
+            "quote": "人中平長，至老吉昌",
+            "reference": "《신상전편(神相全編)》 권4 〈相人中篇〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "upperFace",
+            "part": "이마",
+            "title": "상정(上停) · 이마 높이",
+            "band": "low",
+            "bandLabel": "낮은 편",
+            "measurement": "이마 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 57
+          },
+          {
+            "key": "foreheadWidth",
+            "part": "이마",
+            "title": "천정(天庭) · 이마 너비",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "이마 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 64
+          },
+          {
+            "key": "midFace",
+            "part": "삼정",
+            "title": "중정(中停) · 눈썹에서 코끝",
+            "band": "high",
+            "bandLabel": "긴 편",
+            "measurement": "가운데 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 71,
+            "quote": "中停隆而直，峻而靜者，主壽也",
+            "reference": "《신상전편(神相全編)》 권1 〈面三停〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "jawWidth",
+            "part": "턱",
+            "title": "지각(地閣) · 턱 너비",
+            "band": "low",
+            "bandLabel": "갸름한 편",
+            "measurement": "턱 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 78,
+            "quote": "頷骨闊者富，尖者窮",
+            "reference": "《신상전편(神相全編)》 권3 〈相面〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "cheekWidth",
+            "part": "광대",
+            "title": "관골(顴骨) · 광대",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "광대 너비 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 85
+          },
+          {
+            "key": "thirdsBalance",
+            "part": "삼정",
+            "title": "삼정(三停)의 균형",
+            "band": "high",
+            "bandLabel": "고른 편",
+            "measurement": "상·중·하 비율 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 37,
+            "quote": "三停平等，富貴榮顯",
+            "reference": "《신상전편(神相全編)》 권2 〈三才三停論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          },
+          {
+            "key": "symmetry",
+            "part": "전체",
+            "title": "오악(五嶽)의 조응 · 좌우 균형",
+            "band": "low",
+            "bandLabel": "차이 나는 편",
+            "measurement": "좌우 균형 점수 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 44,
+            "quote": "一顴高，一顴低",
+            "reference": "《신상전편(神相全編)》 권1 〈論形不足〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          }
+        ],
+        "highlights": [
+          {
+            "label": "인성 점수",
+            "value": 49,
+            "unit": "점"
+          }
+        ],
+        "additional": [
+          {
+            "key": "kindness",
+            "label": "인성 점수",
+            "value": 49,
+            "unit": "점"
+          },
+          {
+            "key": "mischief",
+            "label": "못된 지수",
+            "value": 66,
+            "unit": "점"
+          },
+          {
+            "key": "wit",
+            "label": "잔머리 지수",
+            "value": 83,
+            "unit": "점"
+          },
+          {
+            "key": "stubborn",
+            "label": "고집 지수",
+            "value": 57,
+            "unit": "점"
+          },
+          {
+            "key": "swagger",
+            "label": "허세 지수",
+            "value": 74,
+            "unit": "점"
+          },
+          {
+            "key": "flirt",
+            "label": "바람둥이 지수",
+            "value": 48,
+            "unit": "점"
+          },
+          {
+            "key": "jealousy",
+            "label": "질투 지수",
+            "value": 65,
+            "unit": "점"
+          },
+          {
+            "key": "humor",
+            "label": "유머 지수",
+            "value": 82,
+            "unit": "점"
+          },
+          {
+            "key": "loyalty",
+            "label": "의리 지수",
+            "value": 56,
+            "unit": "점"
+          },
+          {
+            "key": "greed",
+            "label": "욕심 지수",
+            "value": 73,
+            "unit": "점"
+          },
+          {
+            "key": "lazy",
+            "label": "게으름 지수",
+            "value": 47,
+            "unit": "점"
+          },
+          {
+            "key": "pride",
+            "label": "자존심 지수",
+            "value": 64,
+            "unit": "점"
+          },
+          {
+            "key": "innocence",
+            "label": "순수함 지수",
+            "value": 81,
+            "unit": "점"
+          },
+          {
+            "key": "playful",
+            "label": "장난꾸러기 지수",
+            "value": 55,
+            "unit": "점"
+          },
+          {
+            "key": "romance",
+            "label": "로맨틱 지수",
+            "value": 72,
+            "unit": "점"
+          }
+        ],
+        "fortune": {
+          "key": "people",
+          "name": "인복",
+          "reading": "임시 풀이"
+        },
+        "caution": {
+          "key": "none",
+          "name": "살펴볼 점",
+          "reading": "임시 풀이"
+        },
+        "wealth": {
+          "title": "재물운",
+          "name": "고른 편",
+          "parts": []
+        },
+        "palaces": {
+          "title": "관상 부위",
+          "items": [],
+          "excluded": []
+        },
+        "grade": {
+          "grade": "B"
+        },
+        "traits": {
+          "kindness": 49,
+          "mischief": 66,
+          "wit": 83,
+          "stubborn": 57,
+          "swagger": 74,
+          "flirt": 48,
+          "jealousy": 65,
+          "humor": 82,
+          "loyalty": 56,
+          "greed": 73,
+          "lazy": 47,
+          "pride": 64,
+          "innocence": 81,
+          "playful": 55,
+          "romance": 72
+        },
+        "fortunes": {
+          "wealth": 62,
+          "career": 55,
+          "power": 62,
+          "later": 59,
+          "people": 62
+        }
+      }
+    },
+    "d": {
+      "id": "d",
+      "photoId": "d",
+      "portrait": "/art/face-d.svg",
+      "scores": {
+        "readings": [
+          {
+            "key": "browGap",
+            "part": "눈썹",
+            "title": "인당(印堂) · 눈썹 사이",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "눈썹 사이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 35,
+            "quote": "要豐闊平正，兩眉舒展",
+            "reference": "《신상전편(神相全編)》 권4 〈相印堂〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "browLength",
+            "part": "눈썹",
+            "title": "눈썹 길이",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "눈썹 길이 / 눈 길이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 42,
+            "quote": "眉短於目，心性孤獨",
+            "reference": "《신상전편(神相全編)》 권3 〈論眉〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "browTilt",
+            "part": "눈썹",
+            "title": "눈썹 기울기",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "눈썹 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 49
+          },
+          {
+            "key": "eyeLength",
+            "part": "눈",
+            "title": "눈 길이",
+            "band": "high",
+            "bandLabel": "긴 편",
+            "measurement": "눈 길이 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 56,
+            "quote": "眼長而深，光潤者大貴",
+            "reference": "《신상전편(神相全編)》 권3 〈相目論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+          },
+          {
+            "key": "eyeTilt",
+            "part": "눈",
+            "title": "눈꼬리",
+            "band": "low",
+            "bandLabel": "내려간 편",
+            "measurement": "눈꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 63
+          },
+          {
+            "key": "noseLength",
+            "part": "코",
+            "title": "코 길이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "코 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 70
+          },
+          {
+            "key": "noseWidth",
+            "part": "코",
+            "title": "준두(準頭) · 코끝과 콧방울",
+            "band": "high",
+            "bandLabel": "넉넉한 편",
+            "measurement": "콧방울 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 77,
+            "quote": "準頭豐大與人無害",
+            "reference": "《신상전편(神相全編)》 권4 〈相鼻〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "mouthWidth",
+            "part": "입",
+            "title": "입 크기",
+            "band": "low",
+            "bandLabel": "작은 편",
+            "measurement": "입 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 84,
+            "quote": "口小而短者貧",
+            "reference": "《신상전편(神相全編)》 권4 〈相口〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "lipThickness",
+            "part": "입",
+            "title": "입술 두께",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "입술 두께 / 입 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 36
+          },
+          {
+            "key": "mouthTilt",
+            "part": "입",
+            "title": "입꼬리",
+            "band": "high",
+            "bandLabel": "올라간 편",
+            "measurement": "입꼬리 기울기 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 43,
+            "quote": "形如角弓者主官祿",
+            "reference": "《신상전편(神相全編)》 권4 〈相口〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "philtrum",
+            "part": "입",
+            "title": "인중(人中)",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "인중 길이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 50,
+            "quote": "是以欲長而不欲縮",
+            "reference": "《신상전편(神相全編)》 권4 〈人中論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+          },
+          {
+            "key": "upperFace",
+            "part": "이마",
+            "title": "상정(上停) · 이마 높이",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "이마 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 57
+          },
+          {
+            "key": "foreheadWidth",
+            "part": "이마",
+            "title": "천정(天庭) · 이마 너비",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "이마 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 64,
+            "quote": "額為天，欲闊而圓，名曰有天者貴",
+            "reference": "《신상전편(神相全編)》 권2 〈三才三停論〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+          },
+          {
+            "key": "midFace",
+            "part": "삼정",
+            "title": "중정(中停) · 눈썹에서 코끝",
+            "band": "low",
+            "bandLabel": "짧은 편",
+            "measurement": "가운데 높이 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 71,
+            "quote": "中停短促褊塌者，主不仁不義，智識短少",
+            "reference": "《신상전편(神相全編)》 권1 〈面三停〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "jawWidth",
+            "part": "턱",
+            "title": "지각(地閣) · 턱 너비",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "턱 너비 / 얼굴 너비 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 78
+          },
+          {
+            "key": "cheekWidth",
+            "part": "광대",
+            "title": "관골(顴骨) · 광대",
+            "band": "high",
+            "bandLabel": "넓은 편",
+            "measurement": "광대 너비 / 얼굴 높이 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 85,
+            "quote": "面上有骨卓起，名為顴骨，主權勢",
+            "reference": "《신상전편(神相全編)》 권1 〈相骨〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "thirdsBalance",
+            "part": "삼정",
+            "title": "삼정(三停)의 균형",
+            "band": "low",
+            "bandLabel": "치우친 편",
+            "measurement": "상·중·하 비율 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 37,
+            "quote": "三停皆稱，乃為上相之人矣",
+            "reference": "《신상전편(神相全編)》 권1 〈面三停〉",
+            "url": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第631卷"
+          },
+          {
+            "key": "symmetry",
+            "part": "전체",
+            "title": "오악(五嶽)의 조응 · 좌우 균형",
+            "band": "mid",
+            "bandLabel": "표준에 가까움",
+            "measurement": "좌우 균형 점수 · 임시 측정값",
+            "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요.",
+            "strength": 44
+          }
+        ],
+        "highlights": [
+          {
+            "label": "인성 점수",
+            "value": 72,
+            "unit": "점"
+          }
+        ],
+        "additional": [
+          {
+            "key": "kindness",
+            "label": "인성 점수",
+            "value": 72,
+            "unit": "점"
+          },
+          {
+            "key": "mischief",
+            "label": "못된 지수",
+            "value": 46,
+            "unit": "점"
+          },
+          {
+            "key": "wit",
+            "label": "잔머리 지수",
+            "value": 63,
+            "unit": "점"
+          },
+          {
+            "key": "stubborn",
+            "label": "고집 지수",
+            "value": 80,
+            "unit": "점"
+          },
+          {
+            "key": "swagger",
+            "label": "허세 지수",
+            "value": 54,
+            "unit": "점"
+          },
+          {
+            "key": "flirt",
+            "label": "바람둥이 지수",
+            "value": 71,
+            "unit": "점"
+          },
+          {
+            "key": "jealousy",
+            "label": "질투 지수",
+            "value": 88,
+            "unit": "점"
+          },
+          {
+            "key": "humor",
+            "label": "유머 지수",
+            "value": 62,
+            "unit": "점"
+          },
+          {
+            "key": "loyalty",
+            "label": "의리 지수",
+            "value": 79,
+            "unit": "점"
+          },
+          {
+            "key": "greed",
+            "label": "욕심 지수",
+            "value": 53,
+            "unit": "점"
+          },
+          {
+            "key": "lazy",
+            "label": "게으름 지수",
+            "value": 70,
+            "unit": "점"
+          },
+          {
+            "key": "pride",
+            "label": "자존심 지수",
+            "value": 87,
+            "unit": "점"
+          },
+          {
+            "key": "innocence",
+            "label": "순수함 지수",
+            "value": 61,
+            "unit": "점"
+          },
+          {
+            "key": "playful",
+            "label": "장난꾸러기 지수",
+            "value": 78,
+            "unit": "점"
+          },
+          {
+            "key": "romance",
+            "label": "로맨틱 지수",
+            "value": 52,
+            "unit": "점"
+          }
+        ],
+        "fortune": {
+          "key": "people",
+          "name": "인복",
+          "reading": "임시 풀이"
+        },
+        "caution": {
+          "key": "none",
+          "name": "살펴볼 점",
+          "reading": "임시 풀이"
+        },
+        "wealth": {
+          "title": "재물운",
+          "name": "고른 편",
+          "parts": []
+        },
+        "palaces": {
+          "title": "관상 부위",
+          "items": [],
+          "excluded": []
+        },
+        "grade": {
+          "grade": "B"
+        },
+        "traits": {
+          "kindness": 72,
+          "mischief": 46,
+          "wit": 63,
+          "stubborn": 80,
+          "swagger": 54,
+          "flirt": 71,
+          "jealousy": 88,
+          "humor": 62,
+          "loyalty": 79,
+          "greed": 53,
+          "lazy": 70,
+          "pride": 87,
+          "innocence": 61,
+          "playful": 78,
+          "romance": 52
+        },
+        "fortunes": {
+          "wealth": 67,
+          "career": 52,
+          "power": 66,
+          "later": 57,
+          "people": 57
+        }
+      }
+    }
+  },
+  "scenarios": {
+    "high": {
+      "personA": "a",
+      "personB": "b",
+      "results": {
+        "love": {
+          "score": 88,
+          "grade": "찰떡궁합",
+          "category": "love",
+          "categoryLabel": "연애",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "business": {
+          "score": 84,
+          "grade": "척척궁합",
+          "category": "business",
+          "categoryLabel": "사업",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "friends": {
+          "score": 91,
+          "grade": "찰떡궁합",
+          "category": "friends",
+          "categoryLabel": "친구",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "family": {
+          "score": 86,
+          "grade": "찰떡궁합",
+          "category": "family",
+          "categoryLabel": "가족",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        }
+      }
+    },
+    "middle": {
+      "personA": "a",
+      "personB": "c",
+      "results": {
+        "love": {
+          "score": 64,
+          "grade": "두근궁합",
+          "category": "love",
+          "categoryLabel": "연애",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 82
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 57
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 49,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 66,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 83,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 57,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 74,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 48,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 65,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 82,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 56,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 73,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 47,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 64,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 81,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 55,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 72,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 55,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 59,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "business": {
+          "score": 60,
+          "grade": "두근궁합",
+          "category": "business",
+          "categoryLabel": "사업",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 82
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 57
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 49,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 66,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 83,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 57,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 74,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 48,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 65,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 82,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 56,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 73,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 47,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 64,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 81,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 55,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 72,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 55,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 59,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "friends": {
+          "score": 68,
+          "grade": "두근궁합",
+          "category": "friends",
+          "categoryLabel": "친구",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 82
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 57
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 49,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 66,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 83,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 57,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 74,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 48,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 65,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 82,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 56,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 73,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 47,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 64,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 81,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 55,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 72,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 55,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 59,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "family": {
+          "score": 62,
+          "grade": "두근궁합",
+          "category": "family",
+          "categoryLabel": "가족",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 82
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 57
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 49,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 66,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 83,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 57,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 74,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 48,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 65,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 82,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 56,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 73,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 47,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 64,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 81,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 55,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 72,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 55,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 59,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 62,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        }
+      }
+    },
+    "low": {
+      "personA": "c",
+      "personB": "d",
+      "results": {
+        "love": {
+          "score": 34,
+          "grade": "티격궁합",
+          "category": "love",
+          "categoryLabel": "연애",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 82,
+              "b": 62
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 57,
+              "b": 80
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 49,
+              "b": 72,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 66,
+              "b": 46,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 83,
+              "b": 63,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 57,
+              "b": 80,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 74,
+              "b": 54,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 48,
+              "b": 71,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 65,
+              "b": 88,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 82,
+              "b": 62,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 56,
+              "b": 79,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 73,
+              "b": 53,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 47,
+              "b": 70,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 64,
+              "b": 87,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 81,
+              "b": 61,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 55,
+              "b": 78,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 72,
+              "b": 52,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 62,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 55,
+              "b": 52,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 62,
+              "b": 66,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 59,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 62,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉長過目，忠直有祿",
+              "quoteMeaning": "눈썹이 눈보다 길면 충직하고 녹이 따른다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "business": {
+          "score": 39,
+          "grade": "티격궁합",
+          "category": "business",
+          "categoryLabel": "사업",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 82,
+              "b": 62
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 57,
+              "b": 80
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 49,
+              "b": 72,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 66,
+              "b": 46,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 83,
+              "b": 63,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 57,
+              "b": 80,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 74,
+              "b": 54,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 48,
+              "b": 71,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 65,
+              "b": 88,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 82,
+              "b": 62,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 56,
+              "b": 79,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 73,
+              "b": 53,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 47,
+              "b": 70,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 64,
+              "b": 87,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 81,
+              "b": 61,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 55,
+              "b": 78,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 72,
+              "b": 52,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 62,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 55,
+              "b": 52,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 62,
+              "b": 66,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 59,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 62,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉長過目，忠直有祿",
+              "quoteMeaning": "눈썹이 눈보다 길면 충직하고 녹이 따른다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "friends": {
+          "score": 31,
+          "grade": "티격궁합",
+          "category": "friends",
+          "categoryLabel": "친구",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 82,
+              "b": 62
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 57,
+              "b": 80
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 49,
+              "b": 72,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 66,
+              "b": 46,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 83,
+              "b": 63,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 57,
+              "b": 80,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 74,
+              "b": 54,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 48,
+              "b": 71,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 65,
+              "b": 88,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 82,
+              "b": 62,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 56,
+              "b": 79,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 73,
+              "b": 53,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 47,
+              "b": 70,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 64,
+              "b": 87,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 81,
+              "b": 61,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 55,
+              "b": 78,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 72,
+              "b": 52,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 62,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 55,
+              "b": 52,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 62,
+              "b": 66,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 59,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 62,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉長過目，忠直有祿",
+              "quoteMeaning": "눈썹이 눈보다 길면 충직하고 녹이 따른다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "family": {
+          "score": 37,
+          "grade": "티격궁합",
+          "category": "family",
+          "categoryLabel": "가족",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 82,
+              "b": 62
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 57,
+              "b": 80
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 49,
+              "b": 72,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 66,
+              "b": 46,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 83,
+              "b": 63,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 57,
+              "b": 80,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 74,
+              "b": 54,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 48,
+              "b": 71,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 65,
+              "b": 88,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 82,
+              "b": 62,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 56,
+              "b": 79,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 73,
+              "b": 53,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 47,
+              "b": 70,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 64,
+              "b": 87,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 81,
+              "b": 61,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 55,
+              "b": 78,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 72,
+              "b": 52,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 62,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 55,
+              "b": 52,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 62,
+              "b": 66,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 59,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 62,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉長過目，忠直有祿",
+              "quoteMeaning": "눈썹이 눈보다 길면 충직하고 녹이 따른다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "尾垂眼者性懦",
+              "quoteMeaning": "눈썹 끝이 눈 쪽으로 처지면 성품이 부드럽다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "卓起者性急",
+              "quoteMeaning": "눈꼬리가 솟으면 성미가 급하다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        }
+      }
+    },
+    "long": {
+      "personA": "a",
+      "personB": "b",
+      "names": [
+        "무지개처럼 긴 첫 번째 별명입니다",
+        "두 번째 사람의 긴 별명입니다"
+      ],
+      "results": {
+        "love": {
+          "score": 78,
+          "grade": "척척궁합",
+          "category": "love",
+          "categoryLabel": "연애",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "business": {
+          "score": 78,
+          "grade": "척척궁합",
+          "category": "business",
+          "categoryLabel": "사업",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "friends": {
+          "score": 78,
+          "grade": "척척궁합",
+          "category": "friends",
+          "categoryLabel": "친구",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        },
+        "family": {
+          "score": 78,
+          "grade": "척척궁합",
+          "category": "family",
+          "categoryLabel": "가족",
+          "best": {
+            "title": "말이 잘 통하는 순간",
+            "reading": "임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.임시 풀이: 서로 다른 속도가 오히려 대화의 시작이 될 수 있어요.",
+            "basis": {
+              "trait": "유머 지수",
+              "part": "눈썹 사이",
+              "a": 79,
+              "b": 59
+            }
+          },
+          "caution": {
+            "title": "서두를 때는 한 박자",
+            "reading": "임시 풀이: 결정을 앞두고 서로의 생각을 한 번씩 확인해 보세요.",
+            "basis": {
+              "trait": "고집 지수",
+              "part": "눈꼬리",
+              "a": 54,
+              "b": 77
+            }
+          },
+          "traits": [
+            {
+              "key": "kindness",
+              "label": "인성 점수",
+              "a": 46,
+              "b": 69,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "mischief",
+              "label": "못된 지수",
+              "a": 63,
+              "b": 86,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "wit",
+              "label": "잔머리 지수",
+              "a": 80,
+              "b": 60,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "stubborn",
+              "label": "고집 지수",
+              "a": 54,
+              "b": 77,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "swagger",
+              "label": "허세 지수",
+              "a": 71,
+              "b": 51,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "flirt",
+              "label": "바람둥이 지수",
+              "a": 88,
+              "b": 68,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "jealousy",
+              "label": "질투 지수",
+              "a": 62,
+              "b": 85,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "humor",
+              "label": "유머 지수",
+              "a": 79,
+              "b": 59,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "loyalty",
+              "label": "의리 지수",
+              "a": 53,
+              "b": 76,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "greed",
+              "label": "욕심 지수",
+              "a": 70,
+              "b": 50,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "lazy",
+              "label": "게으름 지수",
+              "a": 87,
+              "b": 67,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "pride",
+              "label": "자존심 지수",
+              "a": 61,
+              "b": 84,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "innocence",
+              "label": "순수함 지수",
+              "a": 78,
+              "b": 58,
+              "relation": "잘 맞음",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "playful",
+              "label": "장난꾸러기 지수",
+              "a": 52,
+              "b": 75,
+              "relation": "부딪힘",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            },
+            {
+              "key": "romance",
+              "label": "로맨틱 지수",
+              "a": 69,
+              "b": 49,
+              "relation": "채워줌",
+              "reading": "임시 풀이: 두 사람이 이 성향을 함께 쓸 때의 모습을 살펴보세요."
+            }
+          ],
+          "fortunes": [
+            {
+              "key": "wealth",
+              "label": "재물운",
+              "a": 52,
+              "b": 57,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "career",
+              "label": "출세운",
+              "a": 61,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "power",
+              "label": "권세운",
+              "a": 54,
+              "b": 58,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "later",
+              "label": "말년운",
+              "a": 63,
+              "b": 61,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            },
+            {
+              "key": "people",
+              "label": "인복",
+              "a": 72,
+              "b": 67,
+              "reading": "임시 풀이: 서로의 장점을 살피며 역할을 나눠 보세요."
+            }
+          ],
+          "parts": [
+            {
+              "key": "browGap",
+              "part": "인당(印堂) · 눈썹 사이",
+              "a": {
+                "band": "넓은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "좁은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "要豐闊平正，兩眉舒展",
+              "quoteMeaning": "눈썹 사이는 넓고 반듯하며 양쪽 눈썹이 편안히 펼쳐져야 한다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권4 〈相印堂〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第634卷"
+            },
+            {
+              "key": "browLength",
+              "part": "눈썹 길이",
+              "a": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眉短於目，心性孤獨",
+              "quoteMeaning": "눈썹이 눈보다 짧으면 마음이 외롭다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "browTilt",
+              "part": "눈썹 기울기",
+              "a": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "올라간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "昂者氣剛",
+              "quoteMeaning": "눈썹이 올라가면 기세가 굳세다고 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈論眉〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeLength",
+              "part": "눈 길이",
+              "a": {
+                "band": "긴 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "짧은 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "眼長而深，光潤者大貴",
+              "quoteMeaning": "눈이 길고 깊으며 빛이 나면 귀하게 보았다는 뜻이에요.",
+              "source": "《신상전편(神相全編)》 권3 〈相目論〉",
+              "sourceUrl": "https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+            },
+            {
+              "key": "eyeTilt",
+              "part": "눈꼬리",
+              "a": {
+                "band": "내려간 편",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "b": {
+                "band": "표준에 가까움",
+                "reading": "임시 풀이: 이 부위의 특징을 살펴본 뒤 서로의 차이를 이야기해 보세요."
+              },
+              "quote": "",
+              "quoteMeaning": "이 부위의 모습에 관한 옛 관상서의 구절이에요.",
+              "source": "",
+              "sourceUrl": ""
+            }
+          ],
+          "locked": [
+            {
+              "title": "대화의 호흡",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "함께 일할 때",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "쉬는 방식",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            },
+            {
+              "title": "뜻밖의 장점",
+              "reading": "임시 풀이: 두 사람의 얼굴 특징을 나란히 보며 풀어갈 내용입니다."
+            }
+          ]
+        }
+      }
+    },
+    "duplicate": {
+      "personA": "a",
+      "personB": "a",
+      "error": "same-photo"
+    }
+  }
+}

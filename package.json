@@ -1,0 +1,55 @@
+{
+  "name": "modu-facegunghap",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://seungiljang.github.io/modu-facegunghap/",
+  "playStore": {
+    "package": "com.moduseries.facegunghap",
+    "live": false
+  },
+  "appStore": {
+    "id": "",
+    "live": false
+  },
+  "ads": {
+    "testing": false,
+    "android": {
+      "rewarded": ""
+    },
+    "ios": {
+      "rewarded": ""
+    }
+  },
+  "liveUpdate": {
+    "nativeApi": 1
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^8.5.1",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/ios": "^8.6.3",
+    "@capacitor/share": "^8.0.3",
+    "@capgo/capacitor-updater": "^8.54.3",
+    "@mediapipe/tasks-vision": "1.2.3",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.8"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
