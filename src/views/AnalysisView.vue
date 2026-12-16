@@ -23,7 +23,7 @@ onUnmounted(() => clearInterval(timer))
 <template>
   <main class="page stack" style="padding-top:var(--space-7)">
     <p class="eyebrow">03 · 분석 중</p><h1>두 얼굴을<br>스캔하고 있어요</h1>
-    <div class="card two"><ScanFace v-for="slot in ['a','b']" :key="slot" :side="slot" :person="session.people[slot]" /></div>
+    <div class="card two"><ScanFace v-for="slot in ['a','b']" :key="slot" :side="slot" :person="session.people[slot]" :progress="progress" /></div>
     <div class="progress" role="progressbar" :aria-valuenow="progress" aria-valuemin="0" aria-valuemax="100"><i :style="{width:progress+'%'}"></i></div>
     <p role="status">{{ message }} · {{ progress }}%</p>
     <p class="muted">얼굴 사진과 측정값은 이 기기 안에서만 쓰고, 밖으로 보내지 않아요.</p>
