@@ -5,8 +5,8 @@
 | 함수 | 상태 | 하는 일 |
 |---|---|---|
 | `capturePhoto(slot, shot)` | 실제 | 촬영 화면(`useFaceCamera`)이 자동·수동 촬영한 `shot = { canvas, result, captureMetrics }`을 사진 객체로 만든다 |
-| `pickPhoto(file)` | 실제 | 고른 사진 한 장. 1280px 이하로 줄이고 얼굴 1개·정면·밝기·선명도·크기·측정 가능 여부를 확인. 안 되면 `PhotoError`(`code`: `not-image`, `no-face`, `many-faces`, `not-front`, `quality`, `too-small`, `unmeasurable`, `model`) |
-| `findFaces(file)` | 실제, 새로 추가 | 같이 찍은 사진. `{ image, aspect, faces: [{ index, box, issue, message, photo }] }`. 얼굴은 최대 4개까지 찾고 왼쪽부터 정렬. 쓸 수 없는 얼굴은 `photo`가 `null` |
+| `pickPhoto(file, onStage?)` | 실제 | 고른 사진 한 장. 1280px 이하로 줄이고 얼굴 1개·정면·밝기·선명도·크기·측정 가능 여부를 확인. 안 되면 `PhotoError`(`code`: `not-image`, `no-face`, `many-faces`, `not-front`, `quality`, `too-small`, `unmeasurable`, `model`) |
+| `findFaces(file, onStage?)` | 실제, 새로 추가 | 같이 찍은 사진. `{ image, aspect, faces: [{ index, box, issue, message, photo }] }`. 얼굴은 최대 4개까지 찾고 왼쪽부터 정렬. 쓸 수 없는 얼굴은 `photo`가 `null` |
 | `measureFace(photo)` | 실제 | 사진 객체 → 한 사람 |
 | `getCompatibility(a, b, category)` | 실제 | 궁합 결과. 같은 얼굴이면 `same-photo` 오류 |
 | `unlockReadings()` | 실제 | 광고 뒤 풀이 열기. 열어도 되면 `true`. 인성측정의 `rewardGate` 방식: 스토어 앱에 광고 단위와 광고 플러그인이 있으면 보상형 광고가 먼저 나오고, 광고를 못 불러오면 바로 `true`, 끝까지 보지 않고 닫으면 `false`. 웹과 광고 없는 앱은 바로 `true` |
@@ -43,6 +43,8 @@
 같은 사진이거나 측정값이 모두 같으면 `getCompatibility`가 `same-photo` 오류를 낸다.
 
 `src/mock/scenarios.json`에는 높은·중간·낮은 점수, 네 분야, 같은 사진, 긴 별명, 긴 풀이 경우가 있다. `scripts/build-mock.py`가 참조 프로젝트의 **원문 구절만** 가져와 fixture를 생성한다. 다른 풀이 문장은 생성하지 않고 모두 명시적인 임시 문구다. 이 fixture는 개발 서버의 미리보기에만 쓰이고, 배포 빌드에서는 `loadFixtures`가 `preview-disabled` 오류를 내어 열리지 않는다.
+
+`pickPhoto`와 `findFaces`의 `onStage`는 선택 인자다. 지금 하는 단계(`open` 사진 열기, `convert` HEIC 변환, `model` 분석 모델 불러오기, `faces` 얼굴 찾기)를 알려 주고, 화면은 `photoStageLabel`의 문구로 `BusyOverlay`에 보여 준다. 반환 형태는 그대로다.
 
 ## 공유 링크
 

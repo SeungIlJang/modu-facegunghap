@@ -2,10 +2,11 @@
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { session, setPerson } from '../stores/session.js'
-import { findFaces, measureFace } from '../services/compatibility.js'
+import { findFaces, measureFace, photoStageLabel } from '../services/compatibility.js'
 import ConsentNotice from '../components/ConsentNotice.vue'
+import BusyOverlay from '../components/BusyOverlay.vue'
 const router = useRouter()
-const file = ref(null), first = ref(null), second = ref(null), busy = ref(false), error = ref('')
+const file = ref(null), first = ref(null), second = ref(null), busy = ref(false), error = ref(''), stage = ref('open'), picking = ref(false)
 const askConsent = ref(false)
 const group = computed(() => session.group)
 const usable = computed(() => group.value?.faces.filter(face => face.photo) ?? [])
@@ -19,13 +20,13 @@ async function onFile(event) {
   const selected = event.target.files?.[0]
   event.target.value = ''
   if (!selected) return
-  busy.value = true; error.value = ''; first.value = null; second.value = null; session.group = null
+  busy.value = true; picking.value = true; stage.value = 'open'; error.value = ''; first.value = null; second.value = null; session.group = null
   try {
-    session.group = await findFaces(selected)
+    session.group = await findFaces(selected, step => { stage.value = step })
     // With exactly two usable faces, left to right is a sensible start. Either can be swapped.
     if (usable.value.length === 2) { first.value = usable.value[0].index; second.value = usable.value[1].index }
   } catch (caught) { error.value = caught.message }
-  finally { busy.value = false }
+  finally { busy.value = false; picking.value = false }
 }
 function select(face) {
   if (!face.photo) return
@@ -66,10 +67,10 @@ async function done() {
           <button v-for="face in group.faces" :key="face.index" class="face-select-mark live" :class="{ b: second === face.index, unusable: !face.photo }" :style="markStyle(face)" :disabled="!face.photo || busy"
             :aria-label="`왼쪽에서 ${position(face)}번째 얼굴 ${face.photo ? order(face.index) || '선택' : '사용할 수 없음'}`" @click="select(face)">{{ order(face.index) || (face.photo ? position(face) : '×') }}</button>
         </template>
+        <BusyOverlay v-if="picking" :label="photoStageLabel[stage]" />
       </div>
       <p class="muted">{{ group ? '테두리를 누르면 순서대로 지정돼요. 다시 누르면 풀려요.' : '사진을 고르면 얼굴을 찾아 테두리로 표시해요.' }}</p>
     </div>
-    <div v-if="busy" class="notice" role="status">사진 속 얼굴을 살펴보는 중이에요.</div>
     <div v-if="error" class="notice" role="alert">{{ error }}</div>
     <template v-if="group && !busy">
       <div v-if="!group.faces.length" class="notice" role="alert">얼굴을 찾지 못했어요. 두 사람의 얼굴이 정면으로 잘 보이는 사진을 골라 주세요.</div>

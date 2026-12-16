@@ -10,7 +10,7 @@
 
 ## 공통 컴포넌트
 
-`PersonPair`: 같은 크기의 두 얼굴과 이름표. `BasisCompare`: 두 사람의 근거 점수. `QuoteBlock`: 원문·한글 뜻·출처. `FoldList`: 첫 항목만 보이고 나머지는 접어 두는 목록. `ConsentNotice`: 다른 사람을 찍거나 고르기 전 동의 안내. `UpdateBanner`·`VersionLine`: 앱의 라이브 업데이트 진행과 실행 중인 버전(인성측정에서 옮김). 공통 버튼, 카드, pill, 미터와 접힘 목록은 CSS로 만든다.
+`PersonPair`: 같은 크기의 두 얼굴과 이름표. `BasisCompare`: 두 사람의 근거 점수. `QuoteBlock`: 원문·한글 뜻·출처. `FoldList`: 첫 항목만 보이고 나머지는 접어 두는 목록. `BusyOverlay`: 고른 사진이 들어갈 자리에 겹쳐 보이는 도는 고리와 단계 문구. `ConsentNotice`: 다른 사람을 찍거나 고르기 전 동의 안내. `UpdateBanner`·`VersionLine`: 앱의 라이브 업데이트 진행과 실행 중인 버전(인성측정에서 옮김). 공통 버튼, 카드, pill, 미터와 접힘 목록은 CSS로 만든다.
 
 ## 화면
 

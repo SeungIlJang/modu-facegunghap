@@ -53,10 +53,12 @@ export async function capturePhoto(slot, { canvas, result, captureMetrics }) {
 
 // A chosen photo with exactly one face. Throws a PhotoError whose `code` says why it cannot be used; a photo
 // with several faces gives 'many-faces', which the screen can send to the group-photo flow.
-export async function pickPhoto(file) {
+// `onStage` (optional) is told which step is running: 'open', 'convert', 'model' or 'faces' (photoStageLabel).
+export async function pickPhoto(file, onStage) {
+  onStage?.('open')
   const { loadPhotoFile, detectFaces, faceIssue, photoFromFace, PhotoError, photoMessages } = await photoTools()
-  const canvas = await loadPhotoFile(file)
-  const result = await detectFaces(canvas)
+  const canvas = await loadPhotoFile(file, onStage)
+  const result = await detectFaces(canvas, onStage)
   const count = result.faceLandmarks.length
   if (count !== 1) throw new PhotoError(count ? 'many-faces' : 'no-face', photoMessages[count ? 'many-faces' : 'no-face'])
   const issue = faceIssue(result, 0, canvas)
@@ -66,10 +68,11 @@ export async function pickPhoto(file) {
 
 // A photo of several people. Returns the photo to show (an in-memory data URL) and every face found in it,
 // each with its box (0-1 of the photo), an issue code ('' when usable), and its photo object when usable.
-export async function findFaces(file) {
+export async function findFaces(file, onStage) {
+  onStage?.('open')
   const { loadPhotoFile, detectFaces, faceIssue, faceBox, photoFromFace, photoMessages } = await photoTools()
-  const canvas = await loadPhotoFile(file)
-  const result = await detectFaces(canvas)
+  const canvas = await loadPhotoFile(file, onStage)
+  const result = await detectFaces(canvas, onStage)
   const fileId = `${file.name}-${file.size}-${file.lastModified}`
   const faces = result.faceLandmarks.map((points, index) => {
     const issue = faceIssue(result, index, canvas)
@@ -77,6 +80,9 @@ export async function findFaces(file) {
   }).sort((a, b) => a.box.left - b.box.left)
   return { image: canvas.toDataURL('image/jpeg', .85), aspect: canvas.width / canvas.height, faces }
 }
+
+// The words for each step of preparing a chosen photo. Kept here so the screens do not load the face tools early.
+export const photoStageLabel = { open: '사진 여는 중', convert: '사진 변환 중', model: '분석 모델 불러오는 중', faces: '얼굴 찾는 중' }
 
 // Opening the longer readings behind the rewarded ad, the way ai-human-scanner's rewardGate does it: in the store
 // app with an ad unit, a short ad comes first; if no ad can be loaded the readings simply open; closed early, they

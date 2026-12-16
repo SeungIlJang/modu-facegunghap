@@ -26,6 +26,14 @@ export const photoMessages = {
   'model': '얼굴 분석 모델을 불러오지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요.'
 }
 
+// `onStage` below is told which step is running ('convert', 'model', 'faces'); compatibility.js has the words.
+// Lets the screen draw the new message before work that holds the main thread. Never waits long: a hidden tab
+// gets no animation frame, so a timer ends the wait as well.
+const nextPaint = () => new Promise(resolve => {
+  const timer = setTimeout(resolve, 120)
+  requestAnimationFrame(() => setTimeout(() => { clearTimeout(timer); resolve() }, 0))
+})
+
 export function faceBox(points) {
   let left = 1, top = 1, right = 0, bottom = 0
   for (const { x, y } of points) { left = Math.min(left, x); right = Math.max(right, x); top = Math.min(top, y); bottom = Math.max(bottom, y) }
@@ -60,10 +68,13 @@ async function heifToJpeg(file) {
 
 // Reads a chosen file into a canvas no larger than 1280px, in the orientation the user sees (as ai-human-scanner).
 // A format the web view cannot open is converted first; only when that fails too does the user get a message.
-export async function loadPhotoFile(file) {
+export async function loadPhotoFile(file, onStage) {
   if (!file || (!looksLikeImage(file) && !(await isHeif(file)))) throw new PhotoError('not-image', photoMessages['not-image'])
   let image = await openImage(file).catch(() => null)
-  if (!image && await isHeif(file)) image = await heifToJpeg(file).then(openImage).catch(() => null)
+  if (!image && await isHeif(file)) {
+    onStage?.('convert')
+    image = await heifToJpeg(file).then(openImage).catch(() => null)
+  }
   if (!image || !image.naturalWidth) throw new PhotoError('unsupported', photoMessages.unsupported)
   const scale = Math.min(1, MAX_SIDE / Math.max(image.naturalWidth, image.naturalHeight))
   const canvas = document.createElement('canvas')
@@ -73,8 +84,15 @@ export async function loadPhotoFile(file) {
   return canvas
 }
 
-export async function detectFaces(canvas) {
-  try { return (await getDetector('IMAGE')).detect(canvas) }
+export async function detectFaces(canvas, onStage) {
+  try {
+    // The model message appears only when loading really takes a moment (the first photo), not on every photo.
+    const slow = setTimeout(() => onStage?.('model'), 150)
+    const detector = await getDetector('IMAGE').finally(() => clearTimeout(slow))
+    onStage?.('faces')
+    await nextPaint()
+    return detector.detect(canvas)
+  }
   catch (error) {
     if (/SIMD/.test(error.message)) throw new PhotoError('model', error.message)
     throw new PhotoError('model', photoMessages.model)
