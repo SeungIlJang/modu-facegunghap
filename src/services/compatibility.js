@@ -1,3 +1,4 @@
+import { markRaw } from 'vue'
 import { rewardGate } from './rewardGate.js'
 // Fixture preview links (#/result?demo=high) and the mock-case picker are developer tools.
 // They run in `npm run dev`; set VITE_ENABLE_MOCK_PREVIEW=true to keep them in a build for review.
@@ -22,13 +23,16 @@ export async function getMockResult(scenario = 'high', category = 'love') { cons
 // Face analysis (MediaPipe, about 15MB with its model) loads only when a photo is taken or chosen.
 const photoTools = () => import('./facePhoto.js')
 
-// photo → one person: { id, photoId, portrait, scores, values } (docs/DATA_SHAPE.md).
+// photo → one person: { id, photoId, portrait, scores, values, mesh } (docs/DATA_SHAPE.md).
+// mesh: the face's landmarks inside the portrait, kept in memory only so the analysis screen can draw them.
 export async function measureFace(photo) {
   if (photo.mockPersonId) return getMockPerson(photo.mockPersonId)
   const [{ photoMetrics, PhotoError, photoMessages }, { buildPerson }] = await Promise.all([photoTools(), import('./faceValues.js')])
   const metrics = photoMetrics(photo)
   const person = metrics && buildPerson({ id: photo.id, photoId: photo.id, portrait: photo.portrait, metrics })
   if (!person) throw new PhotoError('unmeasurable', photoMessages.unmeasurable)
+  // Not reactive: 478 points that never change.
+  if (photo.mesh) person.mesh = markRaw(photo.mesh)
   return person
 }
 // Two people and a category → the result (docs/DATA_SHAPE.md). Throws an error with message 'same-photo' when both

@@ -44,6 +44,8 @@
 
 `src/mock/scenarios.json`에는 높은·중간·낮은 점수, 네 분야, 같은 사진, 긴 별명, 긴 풀이 경우가 있다. `scripts/build-mock.py`가 참조 프로젝트의 **원문 구절만** 가져와 fixture를 생성한다. 다른 풀이 문장은 생성하지 않고 모두 명시적인 임시 문구다. 이 fixture는 개발 서버의 미리보기에만 쓰이고, 배포 빌드에서는 `loadFixtures`가 `preview-disabled` 오류를 내어 열리지 않는다.
 
+사람 객체에는 `mesh`가 더 붙는다: 얼굴 사진(`portrait`) 안에서의 특징점 위치(0~1) 478개. 분석 화면의 스캔 연출에만 쓰고, 사진·측정값과 같이 메모리에만 있다가 함께 지워진다. 개발용 미리보기 사람에게는 없다.
+
 `pickPhoto`와 `findFaces`의 `onStage`는 선택 인자다. 지금 하는 단계(`open` 사진 열기, `convert` HEIC 변환, `model` 분석 모델 불러오기, `faces` 얼굴 찾기)를 알려 주고, 화면은 `photoStageLabel`의 문구로 `BusyOverlay`에 보여 준다. 반환 형태는 그대로다.
 
 ## 공유 링크

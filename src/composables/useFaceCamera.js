@@ -15,6 +15,8 @@ export function useFaceCamera({ onShot, enabled = () => true }) {
   const video = ref(null), frame = ref(null), stream = shallowRef(null), facing = ref('user')
   const status = ref('카메라를 준비하는 중이에요'), busy = ref(false)
   const guideReady = ref(false), failed = ref(''), hasFace = ref(false)
+  // The tracked face's landmarks and the frame they were found in, for the mesh drawn over the preview.
+  const landmarks = shallowRef(null), sourceSize = shallowRef({ width: 0, height: 0 })
   let getDetector, detector, frameId, run = 0, active = true
   let nextInferenceAt = 0, lastTimestamp = 0, autoRetryAfter = 0
   let pendingHint, hintSince = 0
@@ -27,6 +29,7 @@ export function useFaceCamera({ onShot, enabled = () => true }) {
     cancelFrame()
     stopCamera(stream.value)
     stream.value = null
+    landmarks.value = null
     if (video.value) video.value.srcObject = null
   }
   function schedule(token) {
@@ -41,6 +44,8 @@ export function useFaceCamera({ onShot, enabled = () => true }) {
       if (video.value?.readyState >= 2 && video.value.videoWidth > 0 && now >= nextInferenceAt) {
         const result = trackFace()
         hasFace.value = result.faceLandmarks.length > 0
+        landmarks.value = result.faceLandmarks[0] ?? null
+        if (sourceSize.value.width !== trackingCanvas.width || sourceSize.value.height !== trackingCanvas.height) sourceSize.value = { width: trackingCanvas.width, height: trackingCanvas.height }
         let measurements
         if (now >= autoRetryAfter) {
           const guidance = captureGuidance(result, video.value.videoWidth, video.value.videoHeight, trackingCanvas)
@@ -207,5 +212,5 @@ export function useFaceCamera({ onShot, enabled = () => true }) {
   onMounted(() => { document.addEventListener('visibilitychange', onVisibilityChange); start() })
   onBeforeUnmount(() => { active = false; ++run; document.removeEventListener('visibilitychange', onVisibilityChange); releaseCamera() })
 
-  return { video, frame, stream, facing, status, busy, guideReady, failed, start, switchCamera, requestCapture, releaseCamera }
+  return { video, frame, stream, facing, status, busy, guideReady, failed, landmarks, sourceSize, start, switchCamera, requestCapture, releaseCamera }
 }

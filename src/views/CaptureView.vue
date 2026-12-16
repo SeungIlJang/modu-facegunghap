@@ -1,13 +1,16 @@
 <script setup>
-import { computed, nextTick } from 'vue'
+import { computed, defineAsyncComponent, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { capturePhoto, measureFace } from '../services/compatibility.js'
 import { session, setPerson } from '../stores/session.js'
 import { useFaceCamera } from '../composables/useFaceCamera.js'
 import ConsentNotice from '../components/ConsentNotice.vue'
+// Loaded with the camera: the mesh needs MediaPipe's landmark tables.
+const FaceMesh = defineAsyncComponent(() => import('../components/FaceMesh.vue'))
+const meshColors = { a: '146,210,215', b: '240,178,192' }
 const route = useRoute(), router = useRouter()
 const slot = computed(() => route.params.slot === 'b' ? 'b' : 'a')
-const { video, frame, facing, status, busy, guideReady, failed, start, switchCamera, requestCapture } = useFaceCamera({
+const { video, frame, facing, status, busy, guideReady, failed, landmarks, sourceSize, start, switchCamera, requestCapture } = useFaceCamera({
   enabled: () => session.consent,
   async onShot(shot) {
     try {
@@ -32,6 +35,7 @@ const headline = computed(() => failed.value === 'permission' ? '카메라 권�
     <template v-else>
       <div ref="frame" class="face-guide live" :class="{ ready: guideReady }">
         <video ref="video" autoplay muted playsinline :class="{ mirrored: facing === 'user' }" aria-label="카메라 미리보기"></video>
+        <FaceMesh v-if="landmarks" :landmarks="landmarks" :mirrored="facing === 'user'" :source-width="sourceSize.width" :source-height="sourceSize.height" :color="meshColors[slot]" :bright="guideReady" />
       </div>
       <div class="notice" role="status" aria-atomic="true"><strong>{{ headline }}</strong><br>{{ status }}</div>
       <div v-if="failed" class="button-row"><button class="button secondary" @click="start">다시 시도</button><router-link class="button ghost" to="/prepare">사진 선택</router-link></div>

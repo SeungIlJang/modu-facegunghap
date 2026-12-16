@@ -2,6 +2,7 @@
 // Everything stays in memory. Nothing here writes to storage or sends anything off the device.
 import { getDetector, loadImage } from './faceDetector.js'
 import { isFacingCamera, checkCapturedFace } from '../utils/captureQuality.js'
+import { portraitSquare, pointsInSquare } from '../utils/faceProjection.js'
 import { measureFaceShape } from './faceShapeScore.js'
 import { extractFaceMetrics, measureFaceDetails } from './faceMeasurements.js'
 
@@ -112,23 +113,23 @@ export function faceIssue(result, index, canvas) {
 
 // A square crop around the face, shown in the person's circle. It lives only in memory with the session.
 export function cropPortrait(canvas, points) {
-  const box = faceBox(points)
-  const side = Math.max(box.width * canvas.width, box.height * canvas.height) * 1.35
-  const cx = (box.left + box.width / 2) * canvas.width, cy = (box.top + box.height / 2) * canvas.height
+  const { x, y, side } = portraitSquare(points, canvas.width, canvas.height)
   const out = document.createElement('canvas')
   out.width = out.height = PORTRAIT_SIZE
   const context = out.getContext('2d')
   context.fillStyle = '#E5EFEB'
   context.fillRect(0, 0, PORTRAIT_SIZE, PORTRAIT_SIZE)
-  context.drawImage(canvas, cx - side / 2, cy - side / 2, side, side, 0, 0, PORTRAIT_SIZE, PORTRAIT_SIZE)
+  context.drawImage(canvas, x, y, side, side, 0, 0, PORTRAIT_SIZE, PORTRAIT_SIZE)
   return out.toDataURL('image/jpeg', .85)
 }
 
 // The photo object: the landmarks of one face, the photo's aspect ratio, and, from the camera, the median of
-// several steady frames. The full photo is not kept.
+// several steady frames. The full photo is not kept. `mesh` is the same landmarks placed inside the portrait, for
+// the scan animation on the analysis screen.
 export function photoFromFace(canvas, result, index, id, captureMetrics = null) {
   const landmarks = result.faceLandmarks[index]
-  return { id, aspect: canvas.width / canvas.height, landmarks, captureMetrics, portrait: cropPortrait(canvas, landmarks) }
+  const mesh = pointsInSquare(landmarks, portraitSquare(landmarks, canvas.width, canvas.height), canvas.width, canvas.height)
+  return { id, aspect: canvas.width / canvas.height, landmarks, captureMetrics, portrait: cropPortrait(canvas, landmarks), mesh }
 }
 
 // The measurements behind the scores, as ai-human-scanner's analysis screen computes them: the camera's multi-frame
