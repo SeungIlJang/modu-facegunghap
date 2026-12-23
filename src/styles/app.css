@@ -7,3 +7,4 @@
 .face-guide.live:after{z-index:1;width:76%;height:74%;border-color:#E5EFEB}
 .face-guide.live.ready:after{border-style:solid;border-color:#A6E4C9}
 .face-select-mark.unusable{border-style:dashed;border-color:var(--line);opacity:.8}
+.guide-toc,.guide-step ol,.guide-tips{margin:var(--space-3) 0 0;padding-left:1.4em}.guide-toc li,.guide-step li{margin:6px 0;line-height:1.6;word-break:keep-all}.guide-toc a{color:inherit}.guide-step{scroll-margin-top:72px}.guide-tips{list-style:none;padding:var(--space-3);border-radius:var(--radius-sm);background:var(--surface-soft);color:var(--muted,inherit);font-size:.95em}.guide-tips li::before{content:"TIP · ";font-weight:700;letter-spacing:.04em}

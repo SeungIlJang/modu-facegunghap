@@ -4,7 +4,7 @@ import { previewEnabled } from '../services/compatibility.js'
 const routes = [
   ['/', 'HomeView'], ['/prepare', 'PrepareView'], ['/capture/:slot', 'CaptureView'],
   ['/pair-select', 'PairSelectView'], ['/analysis', 'AnalysisView'], ['/result', 'ResultView'],
-  ['/detail', 'DetailView'], ['/share-card', 'ShareCardView'], ['/shared/:code?', 'SharedView'], ['/settings', 'SettingsView']
+  ['/detail', 'DetailView'], ['/share-card', 'ShareCardView'], ['/shared/:code?', 'SharedView'], ['/settings', 'SettingsView'], ['/guide', 'GuideView']
 ].map(([path, view]) => ({ path, component: () => import(`../views/${view}.vue`) }))
 const router = createRouter({ history: createWebHashHistory(), routes, scrollBehavior: () => ({ top: 0 }) })
 router.beforeEach(async to => {

@@ -16,6 +16,7 @@ function start(key) { resetSession(); session.category = key; router.push('/prep
         <img :src="category.art" alt=""><strong>{{ category.label }}</strong><div class="muted">궁합 보기 →</div>
       </button>
     </div></section>
+    <router-link class="button ghost" to="/guide">처음이라면 · 사용법 보기 →</router-link>
     <div class="notice"><strong>재미로 보는 궁합</strong><br>얼굴 특징으로 만든 놀이 결과예요. 다른 사람을 촬영하거나 사진을 고를 때는 먼저 동의를 받아 주세요.</div>
   </main>
 </template>
